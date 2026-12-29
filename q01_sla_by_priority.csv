@@ -1,0 +1,5 @@
+priority,incidents,avg_resolution_hrs,sla_met_pct
+P1 - Critical,388,3.1,72.2
+P2 - High,1656,6.6,71.7
+P3 - Moderate,5037,20.0,71.2
+P4 - Low,2919,59.9,71.9
