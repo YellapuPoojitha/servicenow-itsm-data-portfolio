@@ -1,1 +1,1501 @@
-
+EmployeeID,Age,Gender,Department,JobRole,MonthlyIncome,YearsAtCompany,OverTime,JobSatisfaction,WorkLifeBalance,DistanceFromHome,Attrition
+1001,45,Female,Sales,Sales Executive,4970,10,Yes,2,3,7,No
+1002,32,Male,Research & Development,Research Director,9150,1,No,3,1,14,No
+1003,49,Female,Research & Development,Lab Technician,5240,11,No,2,1,22,No
+1004,36,Male,Sales,Sales Representative,3960,4,Yes,3,1,1,Yes
+1005,31,Female,Sales,Sales Manager,3880,1,No,3,3,16,Yes
+1006,41,Male,Finance,Accountant,1800,3,No,4,3,14,No
+1007,45,Male,Sales,Sales Representative,3510,4,No,4,3,2,No
+1008,29,Male,Sales,Sales Representative,3080,4,No,1,4,7,Yes
+1009,35,Male,Finance,Accountant,1800,1,No,4,2,14,No
+1010,50,Female,Human Resources,HR Manager,11950,10,No,3,2,10,No
+1011,28,Female,Research & Development,Research Scientist,4490,4,No,1,4,20,Yes
+1012,30,Male,Research & Development,Research Director,7280,3,No,4,3,13,Yes
+1013,39,Male,Human Resources,HR Manager,7390,9,Yes,2,3,15,Yes
+1014,26,Male,Sales,Sales Executive,4500,3,No,4,3,25,No
+1015,19,Male,Sales,Sales Representative,1900,0,No,1,3,25,No
+1016,22,Female,IT,Software Engineer,4080,1,Yes,4,3,12,No
+1017,41,Female,Human Resources,HR Manager,11300,6,No,4,3,5,No
+1018,43,Female,Research & Development,Research Director,7750,2,No,1,3,25,No
+1019,43,Male,IT,Software Engineer,3240,3,Yes,3,3,12,No
+1020,41,Male,Research & Development,Research Director,11670,9,Yes,1,3,11,Yes
+1021,26,Male,Finance,Accountant,3190,3,No,1,3,15,No
+1022,43,Female,Sales,Sales Executive,1800,5,Yes,2,1,9,Yes
+1023,48,Male,Research & Development,Lab Technician,5130,5,Yes,4,3,26,No
+1024,31,Male,Research & Development,Research Scientist,3400,1,No,3,3,18,Yes
+1025,46,Female,Research & Development,Lab Technician,5230,11,No,1,2,18,No
+1026,34,Female,Research & Development,Research Director,10610,7,Yes,4,3,1,Yes
+1027,39,Male,Sales,Sales Manager,9870,9,No,2,3,25,No
+1028,41,Female,IT,Support Analyst,3540,5,Yes,1,4,4,No
+1029,24,Female,IT,Software Engineer,4410,2,No,2,1,13,Yes
+1030,51,Female,Sales,Sales Manager,6410,3,No,4,3,3,No
+1031,30,Male,Research & Development,Lab Technician,1800,0,No,3,3,23,No
+1032,36,Female,Sales,Sales Executive,3900,5,No,4,2,19,Yes
+1033,33,Male,Sales,Sales Representative,1800,2,No,4,2,1,No
+1034,41,Male,Finance,Financial Analyst,5450,5,No,4,3,18,No
+1035,41,Female,Research & Development,Lab Technician,1800,1,No,1,1,20,Yes
+1036,38,Male,Sales,Sales Manager,5520,2,No,2,3,6,No
+1037,50,Female,Human Resources,HR Manager,9470,8,Yes,1,3,18,No
+1038,40,Female,Sales,Sales Representative,1800,5,No,3,2,12,Yes
+1039,34,Female,Finance,Finance Manager,11210,5,No,2,2,14,No
+1040,19,Female,Sales,Sales Representative,2480,0,No,2,3,13,Yes
+1041,35,Female,Sales,Sales Manager,9520,3,Yes,3,4,26,No
+1042,35,Male,Sales,Sales Executive,4590,4,No,3,4,7,No
+1043,30,Male,Research & Development,Lab Technician,3470,2,No,3,3,3,No
+1044,30,Male,Research & Development,Research Director,6250,1,No,3,3,13,No
+1045,43,Male,Finance,Financial Analyst,5320,5,No,4,4,19,No
+1046,47,Female,Human Resources,HR Executive,4580,8,Yes,1,1,23,Yes
+1047,54,Female,Research & Development,Lab Technician,6790,17,No,3,3,13,Yes
+1048,48,Female,Sales,Sales Representative,2930,11,Yes,2,3,7,Yes
+1049,31,Male,Sales,Sales Manager,11080,5,No,4,4,3,No
+1050,40,Female,Finance,Financial Analyst,5040,9,No,4,3,17,Yes
+1051,25,Male,Research & Development,Research Director,7850,3,No,2,3,8,No
+1052,44,Male,Human Resources,HR Manager,8130,11,Yes,4,3,28,No
+1053,41,Female,Sales,Sales Manager,9590,2,No,4,4,16,No
+1054,32,Female,Sales,Sales Manager,7990,2,No,4,3,25,No
+1055,36,Female,IT,Support Analyst,4700,2,Yes,1,2,10,No
+1056,35,Female,Research & Development,Lab Technician,4390,6,No,2,4,10,No
+1057,32,Male,Research & Development,Research Scientist,2180,3,Yes,3,4,24,Yes
+1058,49,Female,Research & Development,Lab Technician,7870,14,No,2,3,15,No
+1059,60,Female,Sales,Sales Representative,3970,12,No,2,4,25,No
+1060,45,Female,Sales,Sales Representative,1800,0,No,1,3,4,No
+1061,47,Male,Sales,Sales Manager,8380,3,No,1,3,19,No
+1062,39,Male,IT,IT Manager,9940,4,No,4,3,25,No
+1063,34,Female,Research & Development,Research Director,9540,1,No,2,3,2,No
+1064,57,Female,Sales,Sales Manager,10900,11,No,1,1,13,No
+1065,34,Male,IT,IT Manager,7340,0,No,3,3,12,No
+1066,41,Female,Sales,Sales Representative,3790,3,No,3,3,29,No
+1067,36,Male,Sales,Sales Executive,2210,0,No,3,3,7,Yes
+1068,43,Male,Research & Development,Research Director,7080,1,No,4,3,27,No
+1069,37,Male,Finance,Finance Manager,10200,6,No,2,2,3,No
+1070,43,Male,Sales,Sales Representative,3670,6,No,4,3,8,No
+1071,26,Male,IT,Software Engineer,3150,3,Yes,4,3,17,No
+1072,36,Female,Sales,Sales Representative,4660,1,No,1,3,24,Yes
+1073,50,Male,Sales,Sales Manager,8820,3,No,4,3,8,No
+1074,28,Male,Sales,Sales Executive,1800,0,Yes,4,3,19,No
+1075,31,Male,Research & Development,Research Scientist,3900,1,No,3,2,1,No
+1076,50,Female,IT,IT Manager,8910,5,Yes,2,4,10,Yes
+1077,41,Male,Research & Development,Lab Technician,5150,5,No,2,2,18,No
+1078,47,Female,IT,Software Engineer,2170,3,No,3,3,8,No
+1079,19,Male,Sales,Sales Manager,6340,0,Yes,2,3,16,No
+1080,39,Male,Research & Development,Lab Technician,1800,4,No,4,1,1,No
+1081,26,Male,Sales,Sales Representative,4230,0,No,1,1,20,No
+1082,25,Male,Finance,Accountant,5290,2,Yes,1,2,1,No
+1083,41,Male,Finance,Finance Manager,11250,6,Yes,4,3,3,Yes
+1084,48,Male,Research & Development,Lab Technician,5300,7,No,4,3,20,No
+1085,24,Female,Research & Development,Lab Technician,3140,1,No,1,3,27,No
+1086,27,Male,Research & Development,Lab Technician,2800,2,Yes,2,4,13,Yes
+1087,32,Female,IT,IT Manager,10320,6,No,4,2,10,Yes
+1088,36,Male,Sales,Sales Representative,3190,3,Yes,3,3,11,Yes
+1089,25,Female,Sales,Sales Manager,6620,2,No,1,3,4,No
+1090,58,Female,Research & Development,Lab Technician,5310,4,No,3,3,7,No
+1091,43,Male,Sales,Sales Representative,5470,5,Yes,3,4,25,No
+1092,34,Male,IT,Software Engineer,3630,1,No,1,3,25,No
+1093,33,Male,IT,Support Analyst,4330,6,No,4,2,8,No
+1094,58,Male,Research & Development,Lab Technician,6090,13,No,4,3,7,No
+1095,58,Female,Human Resources,HR Executive,7450,15,Yes,4,3,8,No
+1096,33,Female,Human Resources,HR Manager,9430,5,No,4,2,16,No
+1097,40,Male,IT,IT Manager,6060,1,Yes,3,3,24,Yes
+1098,49,Female,Finance,Financial Analyst,5020,10,Yes,4,4,6,Yes
+1099,27,Female,Sales,Sales Manager,6230,1,No,1,3,22,No
+1100,32,Female,Human Resources,HR Executive,5470,4,No,3,3,10,No
+1101,49,Female,Sales,Sales Representative,1800,2,Yes,3,3,18,No
+1102,31,Female,Research & Development,Research Scientist,1800,1,No,1,3,23,No
+1103,33,Female,IT,IT Manager,6490,1,No,1,2,1,No
+1104,25,Male,Finance,Financial Analyst,3380,2,Yes,3,4,26,No
+1105,30,Female,IT,Support Analyst,1800,1,No,1,2,19,No
+1106,43,Female,Sales,Sales Executive,6420,4,Yes,3,3,7,No
+1107,30,Male,Research & Development,Lab Technician,4240,2,Yes,1,4,29,Yes
+1108,25,Female,Sales,Sales Manager,4840,3,No,4,2,6,No
+1109,32,Male,Finance,Accountant,4430,5,No,2,2,3,No
+1110,53,Male,Sales,Sales Representative,6220,10,No,4,2,20,No
+1111,39,Female,Sales,Sales Representative,2820,7,No,3,1,9,Yes
+1112,32,Male,Research & Development,Research Scientist,2350,0,No,2,3,25,No
+1113,39,Male,Sales,Sales Executive,3900,4,Yes,2,3,17,Yes
+1114,41,Male,IT,Support Analyst,2480,3,No,4,2,4,No
+1115,38,Male,Human Resources,HR Manager,9250,6,Yes,1,3,16,Yes
+1116,21,Male,Sales,Sales Executive,2990,0,No,3,3,21,Yes
+1117,40,Female,Research & Development,Research Scientist,4910,10,No,1,2,26,No
+1118,35,Male,Sales,Sales Manager,8350,3,No,3,2,2,No
+1119,45,Male,Research & Development,Research Director,9190,11,No,3,3,5,No
+1120,25,Female,Sales,Sales Manager,9390,3,No,3,4,5,Yes
+1121,47,Female,Sales,Sales Executive,3760,7,Yes,4,4,22,No
+1122,33,Male,Sales,Sales Manager,9310,0,No,1,3,29,No
+1123,22,Female,Research & Development,Lab Technician,5590,0,No,4,3,9,No
+1124,49,Male,Human Resources,HR Manager,11930,6,No,1,3,2,No
+1125,32,Male,Research & Development,Research Director,8380,5,No,1,2,27,Yes
+1126,40,Male,Human Resources,HR Manager,9730,5,No,4,3,13,No
+1127,36,Male,Research & Development,Research Director,9650,8,No,2,3,1,No
+1128,47,Female,Sales,Sales Executive,7330,13,No,3,4,10,No
+1129,47,Male,Research & Development,Lab Technician,2830,5,No,1,2,10,No
+1130,47,Male,Research & Development,Lab Technician,5430,14,No,3,1,18,No
+1131,44,Female,Finance,Financial Analyst,4640,7,Yes,1,1,15,No
+1132,22,Male,Sales,Sales Executive,1800,0,No,3,3,16,No
+1133,22,Female,Sales,Sales Representative,4320,0,Yes,2,3,15,Yes
+1134,39,Male,Research & Development,Lab Technician,4850,4,No,4,2,19,No
+1135,28,Male,Finance,Accountant,3620,2,No,4,4,17,No
+1136,41,Female,Finance,Finance Manager,7890,2,No,3,3,17,No
+1137,39,Male,IT,Support Analyst,5100,9,Yes,3,3,29,No
+1138,24,Male,Sales,Sales Representative,4260,1,No,4,3,7,No
+1139,28,Female,IT,Software Engineer,3550,3,No,4,3,23,No
+1140,27,Female,Human Resources,HR Manager,7820,1,Yes,3,3,13,Yes
+1141,29,Male,Sales,Sales Representative,5940,2,No,1,3,3,Yes
+1142,35,Female,Research & Development,Lab Technician,3650,3,No,2,2,5,No
+1143,43,Female,Sales,Sales Representative,4970,9,Yes,3,2,2,No
+1144,49,Female,IT,Support Analyst,3740,5,No,4,3,4,No
+1145,28,Female,IT,IT Manager,9720,1,No,4,3,3,No
+1146,32,Male,IT,Support Analyst,3340,5,Yes,4,4,3,Yes
+1147,51,Female,IT,Software Engineer,4960,10,Yes,2,4,15,No
+1148,45,Male,Sales,Sales Representative,4770,2,No,4,3,29,Yes
+1149,39,Male,IT,Support Analyst,4880,2,No,3,1,27,No
+1150,19,Female,Sales,Sales Representative,4610,0,No,3,2,22,Yes
+1151,28,Male,Sales,Sales Manager,7470,4,No,1,2,13,No
+1152,38,Male,Research & Development,Research Scientist,4430,4,Yes,3,2,6,No
+1153,32,Male,Research & Development,Research Director,8230,5,No,3,3,22,Yes
+1154,55,Female,Research & Development,Lab Technician,6640,11,No,3,3,15,No
+1155,38,Female,Research & Development,Lab Technician,2670,8,No,3,1,6,Yes
+1156,40,Female,Research & Development,Research Director,9750,8,Yes,1,2,1,No
+1157,27,Female,Sales,Sales Representative,4760,2,Yes,4,4,14,No
+1158,27,Male,Human Resources,HR Executive,3120,1,Yes,1,3,20,No
+1159,31,Male,Research & Development,Lab Technician,1800,2,No,4,3,4,No
+1160,31,Female,IT,Software Engineer,4950,3,Yes,2,3,9,Yes
+1161,35,Female,Research & Development,Research Scientist,5600,8,No,4,3,13,No
+1162,40,Male,IT,IT Manager,8040,3,Yes,2,2,26,No
+1163,39,Male,Research & Development,Lab Technician,4730,7,Yes,4,3,6,No
+1164,46,Male,Research & Development,Research Scientist,2970,3,Yes,3,1,20,Yes
+1165,25,Female,Human Resources,HR Executive,4870,2,No,1,3,25,No
+1166,39,Male,Research & Development,Research Scientist,4680,7,Yes,3,3,27,Yes
+1167,39,Male,Sales,Sales Representative,1800,0,No,1,3,7,No
+1168,51,Male,Finance,Finance Manager,10050,12,No,4,3,26,No
+1169,35,Female,Sales,Sales Representative,7200,7,No,1,2,5,No
+1170,40,Male,Research & Development,Research Scientist,7400,10,Yes,4,4,16,No
+1171,30,Male,Research & Development,Research Director,10300,5,No,2,3,11,Yes
+1172,41,Female,Sales,Sales Executive,2590,4,No,1,3,4,No
+1173,41,Male,Sales,Sales Manager,8960,2,No,3,2,22,No
+1174,31,Male,IT,IT Manager,9700,2,Yes,2,3,14,No
+1175,33,Male,IT,Support Analyst,4570,6,Yes,3,3,3,No
+1176,37,Male,Human Resources,HR Executive,5530,6,Yes,4,2,4,Yes
+1177,42,Male,Finance,Finance Manager,11140,6,Yes,3,2,3,Yes
+1178,27,Female,IT,IT Manager,9070,0,No,4,3,3,No
+1179,45,Male,Research & Development,Research Director,8520,1,Yes,3,1,27,No
+1180,34,Male,Human Resources,HR Manager,9500,4,Yes,3,3,22,Yes
+1181,54,Male,Research & Development,Lab Technician,5450,15,No,1,1,14,No
+1182,50,Male,IT,Software Engineer,4950,9,No,4,4,29,No
+1183,33,Female,Research & Development,Lab Technician,4730,3,Yes,4,3,14,Yes
+1184,31,Female,Sales,Sales Executive,5090,0,No,1,1,29,Yes
+1185,59,Male,IT,IT Manager,9070,4,No,3,3,10,No
+1186,43,Male,Human Resources,HR Manager,11400,7,Yes,1,2,25,No
+1187,42,Female,IT,IT Manager,8500,3,No,4,3,21,No
+1188,33,Female,Research & Development,Research Scientist,2340,4,No,4,4,20,No
+1189,36,Female,IT,IT Manager,8180,0,Yes,1,3,24,Yes
+1190,44,Female,Research & Development,Lab Technician,5450,7,Yes,4,4,26,No
+1191,43,Male,Research & Development,Lab Technician,3100,6,No,3,3,19,No
+1192,29,Female,Sales,Sales Manager,6220,0,No,3,3,24,No
+1193,48,Male,Research & Development,Lab Technician,6440,12,Yes,1,3,2,No
+1194,40,Female,IT,Software Engineer,4320,8,No,4,3,24,No
+1195,28,Female,IT,IT Manager,8600,1,Yes,3,3,17,No
+1196,46,Male,IT,IT Manager,8040,8,No,4,3,21,No
+1197,35,Male,Research & Development,Research Scientist,6000,7,Yes,3,4,26,No
+1198,44,Female,Finance,Financial Analyst,3520,6,No,3,2,17,No
+1199,32,Female,Sales,Sales Representative,4660,5,No,3,3,10,No
+1200,40,Male,IT,Support Analyst,1800,1,No,1,3,12,No
+1201,22,Male,Research & Development,Research Director,8940,0,No,2,2,14,No
+1202,40,Male,Sales,Sales Executive,3470,2,Yes,4,3,6,Yes
+1203,23,Female,Research & Development,Research Director,11350,2,No,3,3,4,No
+1204,38,Male,Research & Development,Lab Technician,1800,3,Yes,1,4,19,Yes
+1205,19,Male,Research & Development,Research Scientist,1800,0,No,4,3,16,No
+1206,36,Male,IT,IT Manager,8930,1,Yes,4,2,14,No
+1207,44,Female,Sales,Sales Representative,5790,6,No,3,2,25,No
+1208,41,Male,Research & Development,Lab Technician,1800,5,No,1,2,29,Yes
+1209,48,Male,Research & Development,Research Director,12170,12,Yes,4,3,16,No
+1210,27,Female,Research & Development,Research Scientist,4900,3,No,1,2,27,No
+1211,51,Male,Research & Development,Lab Technician,8490,12,Yes,4,2,8,No
+1212,52,Female,Sales,Sales Executive,5930,10,No,1,3,29,No
+1213,26,Female,Research & Development,Research Director,5520,1,Yes,3,3,21,Yes
+1214,30,Male,IT,Software Engineer,1800,4,No,2,3,5,No
+1215,32,Male,Sales,Sales Executive,7290,5,No,3,4,9,No
+1216,37,Female,Sales,Sales Representative,5390,7,No,4,4,24,Yes
+1217,39,Female,Sales,Sales Manager,10610,5,Yes,3,3,23,No
+1218,19,Male,Research & Development,Research Director,7050,0,No,4,3,2,No
+1219,42,Male,Finance,Finance Manager,7820,2,No,2,3,29,No
+1220,35,Male,Sales,Sales Executive,4460,7,Yes,4,3,3,No
+1221,28,Male,Finance,Finance Manager,6760,2,No,1,2,17,Yes
+1222,46,Female,Research & Development,Lab Technician,6250,13,No,3,3,5,No
+1223,34,Male,Sales,Sales Manager,6490,2,No,1,2,21,No
+1224,47,Male,Research & Development,Lab Technician,4140,7,No,1,2,20,No
+1225,42,Male,Sales,Sales Manager,10490,4,No,1,3,6,No
+1226,34,Female,IT,Support Analyst,4170,5,No,2,3,21,No
+1227,48,Female,Research & Development,Research Scientist,5990,14,No,1,4,21,Yes
+1228,44,Male,Research & Development,Lab Technician,6100,3,No,1,2,13,No
+1229,32,Male,Sales,Sales Executive,5460,3,Yes,4,3,14,No
+1230,22,Male,IT,Support Analyst,2600,0,No,3,2,9,No
+1231,32,Male,IT,Support Analyst,1800,1,No,4,3,4,No
+1232,43,Female,Research & Development,Research Scientist,4490,0,No,4,2,4,No
+1233,35,Male,Research & Development,Research Scientist,7070,8,No,1,3,15,No
+1234,53,Male,IT,IT Manager,8570,6,No,4,3,3,No
+1235,39,Female,Finance,Finance Manager,11930,7,Yes,4,3,16,No
+1236,39,Female,Sales,Sales Representative,3840,8,No,1,1,12,No
+1237,41,Male,Sales,Sales Executive,4370,7,No,4,3,1,No
+1238,29,Female,Research & Development,Lab Technician,2160,1,No,1,3,5,Yes
+1239,36,Female,Research & Development,Research Director,9730,6,No,4,2,8,No
+1240,31,Female,Sales,Sales Manager,9250,6,Yes,4,4,7,No
+1241,19,Male,Sales,Sales Executive,4700,0,No,3,3,28,No
+1242,21,Female,Sales,Sales Manager,7330,1,Yes,3,2,7,No
+1243,44,Male,Research & Development,Research Director,11730,11,No,3,3,4,No
+1244,33,Male,IT,Software Engineer,4200,5,Yes,4,2,23,Yes
+1245,36,Male,Research & Development,Research Director,9830,6,Yes,3,3,9,No
+1246,24,Female,Sales,Sales Manager,6930,2,No,2,1,2,Yes
+1247,32,Male,Sales,Sales Executive,3440,3,No,2,3,23,Yes
+1248,44,Male,Research & Development,Lab Technician,8150,11,No,1,4,4,No
+1249,38,Male,IT,Software Engineer,4100,1,No,1,4,27,Yes
+1250,32,Male,Finance,Financial Analyst,2370,5,No,2,2,6,No
+1251,51,Male,Research & Development,Research Scientist,2560,2,No,3,3,27,No
+1252,36,Female,Finance,Accountant,1970,3,No,4,3,15,No
+1253,34,Female,Finance,Accountant,2720,4,No,3,3,26,No
+1254,47,Male,Research & Development,Research Scientist,4760,10,Yes,4,3,7,No
+1255,21,Male,IT,Support Analyst,1800,1,Yes,4,1,9,Yes
+1256,42,Male,Research & Development,Research Scientist,3870,2,No,3,3,25,No
+1257,27,Female,Sales,Sales Representative,3900,0,No,2,3,14,Yes
+1258,30,Male,Research & Development,Research Scientist,3090,1,No,1,3,11,No
+1259,31,Female,Sales,Sales Representative,3100,4,No,1,4,1,No
+1260,38,Female,Human Resources,HR Executive,3410,2,No,3,3,22,No
+1261,38,Female,IT,Software Engineer,4260,9,No,3,3,11,No
+1262,40,Male,Finance,Finance Manager,11350,7,No,4,3,9,Yes
+1263,39,Female,Research & Development,Lab Technician,7020,3,No,3,1,21,No
+1264,50,Female,Sales,Sales Representative,1800,10,No,1,3,4,No
+1265,52,Male,Finance,Accountant,3440,1,Yes,4,3,9,No
+1266,43,Female,IT,Software Engineer,4850,7,No,2,3,8,Yes
+1267,44,Female,Finance,Accountant,3470,2,No,2,3,28,Yes
+1268,34,Male,Research & Development,Lab Technician,3720,5,No,1,3,5,No
+1269,27,Male,Human Resources,HR Manager,5590,1,No,4,3,12,No
+1270,42,Male,Research & Development,Lab Technician,4330,6,No,3,2,22,No
+1271,37,Female,Sales,Sales Executive,3850,6,Yes,2,3,2,No
+1272,45,Male,Research & Development,Research Scientist,3270,3,No,2,4,29,No
+1273,20,Female,IT,IT Manager,7460,0,No,4,3,26,No
+1274,60,Male,Research & Development,Lab Technician,2740,3,Yes,4,3,3,No
+1275,25,Female,Human Resources,HR Executive,6940,3,Yes,4,1,29,Yes
+1276,37,Female,Research & Development,Lab Technician,3530,9,Yes,2,4,10,No
+1277,46,Female,Research & Development,Research Scientist,4500,8,No,3,3,5,No
+1278,24,Male,Finance,Finance Manager,5600,0,No,1,3,9,No
+1279,32,Female,Sales,Sales Representative,3570,4,No,2,4,5,Yes
+1280,19,Female,Research & Development,Lab Technician,4860,0,No,4,3,4,No
+1281,24,Male,Sales,Sales Executive,2460,0,No,4,1,12,No
+1282,19,Female,Finance,Finance Manager,6270,0,Yes,4,3,8,No
+1283,38,Female,Research & Development,Lab Technician,3080,8,Yes,4,3,9,Yes
+1284,40,Female,Research & Development,Research Director,10260,6,No,3,2,25,No
+1285,34,Female,Sales,Sales Representative,2730,4,No,2,3,18,No
+1286,48,Male,Research & Development,Research Scientist,7950,14,No,1,2,26,No
+1287,50,Male,Research & Development,Research Director,6480,0,Yes,4,3,22,No
+1288,37,Male,Sales,Sales Representative,4280,8,No,3,4,14,No
+1289,35,Female,Sales,Sales Representative,4670,7,Yes,4,3,17,No
+1290,34,Female,Research & Development,Lab Technician,1980,6,No,3,2,15,No
+1291,33,Female,Research & Development,Research Director,10610,4,No,4,3,26,Yes
+1292,49,Male,Research & Development,Research Scientist,4960,13,No,4,3,29,No
+1293,39,Female,Finance,Financial Analyst,4350,5,No,2,3,5,No
+1294,34,Female,Finance,Accountant,4160,3,No,4,3,19,No
+1295,35,Female,Finance,Accountant,7350,4,Yes,3,4,29,Yes
+1296,42,Male,IT,IT Manager,8240,0,No,3,3,12,No
+1297,33,Male,Research & Development,Research Scientist,3790,0,No,4,3,4,No
+1298,40,Male,Research & Development,Research Scientist,3360,5,No,4,4,21,No
+1299,37,Male,Research & Development,Lab Technician,3910,5,No,3,4,17,Yes
+1300,49,Male,Research & Development,Research Director,7830,1,No,3,1,13,No
+1301,48,Male,Sales,Sales Representative,7650,11,No,3,3,22,No
+1302,24,Male,IT,Support Analyst,1800,0,No,3,3,16,Yes
+1303,36,Male,Sales,Sales Manager,8770,2,No,1,2,13,No
+1304,43,Female,Sales,Sales Executive,8750,6,Yes,3,3,29,Yes
+1305,33,Male,Research & Development,Research Director,7670,5,Yes,4,2,25,No
+1306,44,Male,IT,IT Manager,6670,6,No,1,1,9,Yes
+1307,40,Female,Research & Development,Research Scientist,4620,9,No,1,3,13,No
+1308,42,Female,Research & Development,Lab Technician,5200,9,No,4,3,17,No
+1309,36,Female,Human Resources,HR Manager,11630,5,Yes,2,1,14,No
+1310,40,Male,Sales,Sales Representative,6140,9,No,1,2,27,No
+1311,42,Male,Sales,Sales Representative,5530,4,No,2,2,5,No
+1312,24,Male,Research & Development,Research Director,6780,1,No,1,3,20,No
+1313,29,Male,Research & Development,Lab Technician,3430,3,No,1,1,13,No
+1314,28,Female,IT,IT Manager,7970,0,No,4,2,29,No
+1315,52,Male,Research & Development,Research Scientist,2540,4,No,3,4,2,No
+1316,40,Female,IT,Support Analyst,6160,10,No,4,3,13,Yes
+1317,40,Male,Sales,Sales Manager,8070,3,No,1,4,18,No
+1318,39,Male,Sales,Sales Manager,10760,9,No,3,4,5,No
+1319,32,Female,Research & Development,Research Scientist,1800,0,No,1,3,1,No
+1320,30,Male,Sales,Sales Manager,4790,1,No,1,3,7,No
+1321,45,Female,Sales,Sales Manager,10560,3,No,1,3,16,No
+1322,34,Female,Sales,Sales Executive,2610,0,No,2,2,20,No
+1323,51,Female,Research & Development,Research Director,11250,12,No,4,3,3,No
+1324,39,Female,Research & Development,Research Director,12070,2,Yes,2,4,14,Yes
+1325,38,Male,Research & Development,Lab Technician,6000,6,No,3,3,24,No
+1326,35,Male,Finance,Finance Manager,8550,1,Yes,2,1,28,Yes
+1327,36,Female,Research & Development,Research Scientist,3170,5,No,2,2,2,No
+1328,37,Female,Sales,Sales Manager,9410,4,Yes,2,3,9,No
+1329,51,Male,Research & Development,Lab Technician,5480,8,No,2,4,16,Yes
+1330,58,Female,Sales,Sales Manager,11990,15,No,4,3,16,No
+1331,27,Male,Research & Development,Research Scientist,5050,1,No,4,3,12,Yes
+1332,39,Female,Research & Development,Research Director,10960,7,No,2,4,13,No
+1333,43,Female,Research & Development,Research Director,11640,10,No,4,3,17,No
+1334,29,Female,Sales,Sales Manager,6680,1,No,1,1,3,No
+1335,31,Male,Research & Development,Lab Technician,2190,2,Yes,4,1,7,No
+1336,33,Female,Human Resources,HR Executive,5540,4,No,1,3,21,No
+1337,19,Female,IT,IT Manager,7950,0,No,4,3,28,No
+1338,43,Female,Finance,Financial Analyst,1800,0,No,4,3,23,No
+1339,37,Female,Research & Development,Lab Technician,4680,5,Yes,1,1,21,No
+1340,36,Female,Human Resources,HR Manager,9570,6,No,3,3,21,No
+1341,38,Female,Research & Development,Lab Technician,2280,1,Yes,3,3,3,No
+1342,39,Male,Sales,Sales Representative,4260,6,No,3,2,18,No
+1343,58,Male,Finance,Accountant,6630,9,Yes,4,3,6,No
+1344,39,Female,IT,Software Engineer,4710,5,No,1,3,23,No
+1345,45,Female,Finance,Accountant,5160,12,No,3,3,13,No
+1346,32,Female,IT,Software Engineer,1800,0,Yes,4,2,15,No
+1347,40,Male,Finance,Accountant,3690,2,No,2,4,11,No
+1348,34,Male,Sales,Sales Executive,1800,1,Yes,4,4,16,No
+1349,36,Female,Sales,Sales Representative,4400,5,Yes,1,3,17,No
+1350,29,Male,Sales,Sales Manager,8700,4,No,3,3,5,No
+1351,30,Male,Research & Development,Research Scientist,1800,3,Yes,1,3,28,Yes
+1352,41,Male,Human Resources,HR Executive,1800,0,No,3,3,1,No
+1353,44,Female,Research & Development,Lab Technician,3260,6,No,1,4,14,No
+1354,41,Female,Research & Development,Research Scientist,2890,1,Yes,3,2,20,No
+1355,31,Female,IT,Software Engineer,2900,1,No,1,3,5,No
+1356,40,Male,Sales,Sales Manager,10430,3,Yes,4,4,9,No
+1357,19,Female,Human Resources,HR Manager,7590,0,Yes,3,3,24,No
+1358,46,Male,Sales,Sales Executive,5350,9,No,3,3,3,No
+1359,37,Male,Sales,Sales Manager,11010,9,No,4,3,16,No
+1360,40,Female,IT,Software Engineer,3520,5,Yes,3,3,11,No
+1361,48,Female,Human Resources,HR Executive,6110,3,Yes,1,2,5,Yes
+1362,33,Male,Research & Development,Research Scientist,2660,3,Yes,4,2,19,No
+1363,46,Female,Research & Development,Research Scientist,1800,1,No,2,2,29,No
+1364,33,Male,IT,Software Engineer,2770,3,No,3,1,26,Yes
+1365,42,Male,Sales,Sales Representative,6620,7,No,3,2,28,No
+1366,33,Male,Sales,Sales Manager,8310,5,Yes,4,3,22,No
+1367,40,Female,Sales,Sales Manager,9620,10,No,4,2,21,No
+1368,50,Female,Sales,Sales Executive,5360,6,No,4,1,24,No
+1369,31,Female,IT,Software Engineer,4640,1,Yes,3,4,8,Yes
+1370,32,Female,Sales,Sales Representative,3850,6,No,3,2,9,Yes
+1371,34,Male,Finance,Accountant,3920,1,Yes,2,3,18,Yes
+1372,40,Male,Sales,Sales Executive,2520,3,No,3,1,7,No
+1373,60,Male,Research & Development,Research Scientist,5600,3,No,4,3,13,No
+1374,32,Male,Research & Development,Research Scientist,2530,5,No,3,3,1,No
+1375,19,Male,Research & Development,Research Scientist,2130,0,No,4,3,5,No
+1376,31,Female,Research & Development,Research Director,7220,1,No,3,4,28,Yes
+1377,23,Male,Sales,Sales Executive,1800,1,No,4,4,18,No
+1378,32,Female,Research & Development,Research Scientist,2420,0,No,3,1,29,No
+1379,37,Female,Sales,Sales Manager,10460,6,No,3,2,1,No
+1380,29,Male,Sales,Sales Executive,1800,1,No,3,3,11,No
+1381,31,Male,Finance,Accountant,6030,2,Yes,4,3,10,No
+1382,20,Male,Research & Development,Research Director,7900,0,No,1,4,11,No
+1383,39,Male,Sales,Sales Executive,4630,5,Yes,4,4,2,No
+1384,31,Female,Human Resources,HR Executive,2970,5,No,1,4,20,No
+1385,47,Female,Finance,Accountant,2430,0,No,3,3,6,No
+1386,47,Female,Research & Development,Lab Technician,4820,3,Yes,3,3,25,No
+1387,29,Female,Research & Development,Research Director,6340,1,No,2,2,9,Yes
+1388,34,Female,IT,Software Engineer,2440,3,No,4,4,1,No
+1389,38,Female,IT,IT Manager,8830,8,No,1,1,10,No
+1390,44,Female,Research & Development,Lab Technician,4390,12,No,2,3,17,No
+1391,22,Female,Sales,Sales Representative,3780,1,No,3,3,9,No
+1392,37,Male,Sales,Sales Executive,1950,2,No,3,3,25,Yes
+1393,54,Female,IT,Support Analyst,6260,4,No,3,3,2,No
+1394,37,Male,IT,Support Analyst,1800,3,No,4,3,13,No
+1395,39,Male,Finance,Finance Manager,8920,6,No,2,2,24,No
+1396,37,Male,IT,Software Engineer,5140,8,No,2,4,26,No
+1397,27,Male,Research & Development,Lab Technician,1800,2,No,2,3,1,Yes
+1398,46,Male,Sales,Sales Executive,1800,1,Yes,2,3,16,Yes
+1399,40,Female,Finance,Accountant,3770,7,Yes,3,4,17,No
+1400,39,Male,Human Resources,HR Manager,9390,6,No,3,3,13,No
+1401,44,Male,Research & Development,Lab Technician,2680,5,No,4,4,25,Yes
+1402,44,Male,Human Resources,HR Manager,10150,7,No,4,3,18,No
+1403,20,Female,Research & Development,Research Scientist,1800,0,No,2,2,1,No
+1404,42,Male,Research & Development,Research Director,8910,3,No,4,1,25,Yes
+1405,32,Female,Research & Development,Lab Technician,6920,4,No,2,4,23,No
+1406,39,Male,Research & Development,Research Director,10230,4,No,4,4,15,No
+1407,31,Female,IT,Software Engineer,4640,2,No,3,3,5,No
+1408,30,Male,Finance,Financial Analyst,2290,1,No,4,4,12,No
+1409,46,Female,IT,IT Manager,10710,12,No,2,3,20,No
+1410,37,Female,Research & Development,Lab Technician,5800,5,No,2,4,6,No
+1411,35,Male,Research & Development,Lab Technician,4250,7,No,2,3,9,Yes
+1412,35,Male,Finance,Finance Manager,10070,5,No,4,3,21,No
+1413,38,Female,Research & Development,Research Director,6360,1,No,4,1,7,No
+1414,37,Female,IT,IT Manager,8080,0,Yes,1,1,12,No
+1415,19,Male,Sales,Sales Representative,2770,0,Yes,3,4,12,No
+1416,30,Male,Research & Development,Research Director,4810,2,No,1,2,10,No
+1417,35,Female,Research & Development,Research Director,7650,1,No,4,1,29,No
+1418,44,Female,IT,Support Analyst,4630,4,Yes,2,2,7,No
+1419,50,Male,IT,Support Analyst,7790,14,No,1,4,20,No
+1420,29,Male,Sales,Sales Representative,3060,0,No,4,3,7,Yes
+1421,55,Male,Research & Development,Research Scientist,4750,1,No,4,2,25,No
+1422,38,Female,Human Resources,HR Manager,9650,7,No,2,3,11,No
+1423,42,Female,Sales,Sales Executive,3920,8,No,4,3,7,No
+1424,33,Female,IT,Software Engineer,4510,2,No,1,4,22,No
+1425,32,Female,Research & Development,Research Director,10690,0,Yes,2,4,26,No
+1426,51,Male,Finance,Accountant,3590,5,No,1,2,24,No
+1427,36,Female,Sales,Sales Manager,11700,6,No,3,2,24,No
+1428,37,Female,Research & Development,Research Director,7880,2,No,3,2,5,No
+1429,48,Female,Research & Development,Lab Technician,2510,7,No,4,4,17,No
+1430,53,Female,Human Resources,HR Executive,3400,7,No,4,2,23,No
+1431,24,Female,Research & Development,Lab Technician,1850,2,No,2,3,17,Yes
+1432,36,Female,Research & Development,Research Director,10850,5,No,1,3,20,No
+1433,38,Female,Research & Development,Research Director,8620,3,No,3,4,4,No
+1434,54,Female,Research & Development,Research Director,8920,7,No,3,2,9,No
+1435,60,Male,Research & Development,Research Scientist,3660,3,No,3,2,20,No
+1436,37,Male,Finance,Accountant,6850,7,No,2,3,9,No
+1437,41,Female,Research & Development,Lab Technician,3030,2,No,3,4,14,No
+1438,46,Female,Research & Development,Research Director,7060,2,No,3,3,28,No
+1439,48,Male,Sales,Sales Representative,4640,5,No,3,3,29,No
+1440,35,Male,Sales,Sales Executive,2850,5,No,4,4,16,No
+1441,46,Female,Finance,Accountant,5500,7,No,4,3,5,No
+1442,32,Male,Research & Development,Research Scientist,3990,0,No,1,2,26,No
+1443,19,Female,IT,IT Manager,7780,0,Yes,4,3,2,No
+1444,25,Female,Research & Development,Research Director,7490,2,No,2,1,14,Yes
+1445,40,Male,Finance,Finance Manager,10240,8,No,3,3,22,No
+1446,45,Female,Sales,Sales Manager,6330,3,No,3,3,2,No
+1447,19,Female,Finance,Financial Analyst,4860,0,No,4,3,22,No
+1448,22,Female,IT,IT Manager,11380,1,No,4,4,12,No
+1449,38,Female,Research & Development,Research Director,8170,2,Yes,3,3,24,No
+1450,19,Female,IT,Support Analyst,1800,0,No,2,3,13,Yes
+1451,43,Male,IT,IT Manager,9050,8,Yes,1,2,18,Yes
+1452,47,Female,Research & Development,Research Director,6610,4,No,1,1,14,No
+1453,19,Male,Human Resources,HR Executive,1800,0,No,3,4,12,Yes
+1454,45,Male,Sales,Sales Representative,4850,8,No,2,1,26,No
+1455,36,Female,Sales,Sales Executive,2250,0,Yes,4,3,3,No
+1456,51,Female,Human Resources,HR Manager,7510,3,Yes,3,4,14,No
+1457,41,Female,Research & Development,Lab Technician,5120,3,No,2,3,16,Yes
+1458,36,Female,Finance,Finance Manager,10120,8,No,4,2,6,No
+1459,39,Female,Sales,Sales Manager,7950,6,Yes,3,1,8,No
+1460,47,Female,IT,Software Engineer,4090,3,No,4,2,26,No
+1461,40,Male,Finance,Financial Analyst,3480,9,Yes,2,3,13,Yes
+1462,39,Female,Finance,Finance Manager,8250,4,No,3,3,5,No
+1463,25,Male,Finance,Finance Manager,7210,3,Yes,4,3,5,No
+1464,43,Male,Sales,Sales Manager,10180,7,No,4,1,4,No
+1465,38,Female,Sales,Sales Manager,7090,0,No,1,2,1,No
+1466,55,Female,Sales,Sales Manager,8870,7,Yes,3,4,10,No
+1467,38,Female,Research & Development,Lab Technician,4820,6,Yes,4,3,25,No
+1468,37,Male,Sales,Sales Representative,4490,4,No,2,3,3,No
+1469,33,Female,Sales,Sales Executive,4470,5,Yes,2,2,18,No
+1470,45,Male,Sales,Sales Executive,4500,1,No,2,1,13,No
+1471,36,Female,Finance,Accountant,1800,0,No,1,2,15,Yes
+1472,32,Female,Research & Development,Research Director,8420,1,No,2,3,9,No
+1473,53,Male,Human Resources,HR Manager,13540,11,No,4,3,13,No
+1474,54,Male,Research & Development,Lab Technician,3800,4,Yes,2,1,27,Yes
+1475,34,Male,IT,Software Engineer,1800,6,Yes,4,3,11,No
+1476,29,Male,IT,Software Engineer,5240,4,Yes,1,3,19,No
+1477,48,Male,Research & Development,Research Director,7840,2,Yes,3,3,11,No
+1478,31,Female,Research & Development,Research Scientist,3480,0,No,4,3,14,No
+1479,60,Female,Sales,Sales Representative,7400,14,No,4,2,1,No
+1480,37,Male,Research & Development,Research Scientist,5350,6,No,4,3,26,No
+1481,47,Male,Sales,Sales Manager,13180,12,No,1,4,29,No
+1482,27,Male,Research & Development,Research Director,8020,1,No,2,2,15,No
+1483,38,Male,Research & Development,Research Director,8690,0,Yes,2,4,28,No
+1484,48,Male,Research & Development,Research Scientist,4070,11,Yes,4,1,26,Yes
+1485,42,Male,Research & Development,Research Director,8400,7,No,1,1,11,No
+1486,33,Female,Research & Development,Research Director,9560,7,Yes,2,3,18,No
+1487,60,Male,IT,Support Analyst,6800,6,No,4,3,22,No
+1488,45,Male,Sales,Sales Executive,1800,0,No,2,3,15,No
+1489,36,Male,Sales,Sales Manager,6980,0,No,2,3,6,No
+1490,33,Female,Sales,Sales Manager,10420,6,Yes,2,3,22,Yes
+1491,36,Male,IT,Software Engineer,2670,3,Yes,2,2,12,Yes
+1492,51,Male,Human Resources,HR Executive,1800,1,No,3,2,15,Yes
+1493,31,Female,IT,Software Engineer,1800,0,No,2,1,13,No
+1494,39,Female,Finance,Financial Analyst,5600,6,No,2,3,4,No
+1495,31,Male,Sales,Sales Executive,1800,2,No,4,3,29,No
+1496,50,Female,Finance,Accountant,6860,12,No,3,3,10,No
+1497,37,Male,Sales,Sales Executive,4870,5,No,4,3,15,No
+1498,46,Male,Research & Development,Research Director,6960,3,Yes,2,3,6,Yes
+1499,44,Female,Human Resources,HR Manager,10730,8,Yes,1,3,15,No
+1500,33,Male,IT,Software Engineer,1800,3,No,4,4,9,No
+1501,45,Male,Sales,Sales Manager,10210,9,Yes,2,3,9,Yes
+1502,47,Male,Research & Development,Lab Technician,1890,3,No,2,2,28,No
+1503,28,Male,Sales,Sales Executive,3160,1,No,1,4,23,No
+1504,45,Male,Research & Development,Lab Technician,3430,2,No,4,3,9,No
+1505,60,Female,Finance,Accountant,3730,3,No,4,3,1,No
+1506,36,Female,Finance,Financial Analyst,4390,3,No,3,2,6,No
+1507,44,Female,Research & Development,Lab Technician,4090,8,Yes,1,4,7,No
+1508,26,Female,IT,Software Engineer,1800,2,No,1,3,16,No
+1509,43,Male,Finance,Accountant,1800,2,Yes,4,2,11,Yes
+1510,33,Male,Research & Development,Research Scientist,4950,3,No,3,3,10,No
+1511,45,Female,Finance,Accountant,2850,6,No,3,4,11,No
+1512,38,Male,Research & Development,Research Director,7610,2,No,3,4,29,No
+1513,28,Female,Sales,Sales Manager,8990,3,No,3,3,25,No
+1514,48,Male,Research & Development,Research Scientist,3850,5,Yes,3,4,23,No
+1515,36,Female,Research & Development,Research Scientist,1800,1,No,4,4,12,No
+1516,29,Male,Human Resources,HR Executive,1800,3,No,4,2,27,No
+1517,39,Male,Human Resources,HR Manager,9550,2,No,2,4,15,No
+1518,30,Male,Sales,Sales Manager,7260,2,No,4,2,8,No
+1519,42,Male,Human Resources,HR Manager,7920,9,No,2,4,14,No
+1520,38,Male,Finance,Finance Manager,6840,1,No,1,3,7,No
+1521,35,Male,Human Resources,HR Manager,8840,4,Yes,3,2,27,No
+1522,44,Female,Finance,Finance Manager,6770,7,Yes,3,3,12,No
+1523,27,Male,Research & Development,Lab Technician,3020,1,No,4,1,20,No
+1524,47,Female,IT,Support Analyst,3140,2,No,1,4,20,Yes
+1525,20,Male,Sales,Sales Executive,3170,0,No,2,2,10,Yes
+1526,53,Male,Finance,Finance Manager,8790,4,Yes,4,2,6,No
+1527,40,Female,Research & Development,Research Director,7270,4,No,2,3,16,No
+1528,36,Male,IT,Support Analyst,1800,1,No,1,3,22,No
+1529,32,Male,Research & Development,Research Scientist,3150,3,No,2,4,13,No
+1530,43,Male,Human Resources,HR Executive,5220,11,No,4,3,15,No
+1531,37,Female,IT,Software Engineer,4790,0,No,3,4,18,No
+1532,37,Female,IT,Support Analyst,3650,5,Yes,4,3,16,Yes
+1533,48,Male,Research & Development,Research Director,10010,6,Yes,4,2,10,Yes
+1534,34,Male,Finance,Financial Analyst,4490,6,No,3,4,23,Yes
+1535,36,Male,Sales,Sales Manager,7080,7,No,4,2,11,No
+1536,42,Male,Sales,Sales Representative,5210,5,No,3,3,8,No
+1537,48,Male,Research & Development,Research Scientist,3060,4,No,3,3,25,No
+1538,37,Male,Finance,Finance Manager,7860,8,Yes,4,2,22,No
+1539,40,Female,Human Resources,HR Executive,5970,9,Yes,4,3,23,No
+1540,39,Male,Research & Development,Research Scientist,7210,9,No,4,3,3,No
+1541,45,Male,Sales,Sales Manager,7610,1,No,2,3,17,No
+1542,52,Male,Research & Development,Research Director,8970,6,No,1,3,28,No
+1543,30,Male,Research & Development,Lab Technician,2470,3,No,4,3,7,No
+1544,37,Male,Research & Development,Lab Technician,2790,3,No,1,3,26,No
+1545,38,Female,Research & Development,Lab Technician,4780,2,Yes,2,3,10,Yes
+1546,44,Female,Sales,Sales Manager,8870,4,Yes,3,3,24,No
+1547,52,Male,Finance,Accountant,4060,3,No,2,3,19,No
+1548,38,Male,Research & Development,Lab Technician,6210,9,No,3,3,8,No
+1549,40,Male,Sales,Sales Representative,1800,9,No,4,4,12,No
+1550,49,Female,Research & Development,Research Scientist,5590,9,No,4,3,16,No
+1551,27,Female,Finance,Finance Manager,8960,2,No,3,4,10,No
+1552,31,Female,Sales,Sales Representative,4720,6,Yes,3,2,28,No
+1553,34,Male,Sales,Sales Executive,1800,4,No,1,3,4,No
+1554,38,Male,Finance,Accountant,3530,7,No,1,3,20,No
+1555,40,Female,Research & Development,Research Director,8480,0,Yes,1,3,12,No
+1556,34,Female,IT,Support Analyst,4050,3,No,2,1,29,No
+1557,54,Male,Sales,Sales Manager,9090,3,No,3,3,2,No
+1558,32,Male,Finance,Financial Analyst,1800,1,No,2,3,4,No
+1559,37,Female,Sales,Sales Executive,5430,8,No,4,3,5,No
+1560,48,Female,Sales,Sales Manager,13150,11,Yes,2,3,4,No
+1561,45,Male,IT,IT Manager,9120,5,No,3,3,12,No
+1562,38,Male,Finance,Accountant,4800,1,Yes,4,2,1,No
+1563,42,Male,Finance,Financial Analyst,6640,9,Yes,3,3,1,No
+1564,46,Male,IT,Support Analyst,5300,5,No,1,2,19,No
+1565,38,Male,Finance,Accountant,3690,7,No,4,3,6,No
+1566,44,Male,Finance,Financial Analyst,4050,8,No,2,3,25,No
+1567,30,Female,Research & Development,Research Director,7730,4,No,4,1,20,No
+1568,39,Male,Sales,Sales Manager,11100,6,No,3,4,8,No
+1569,23,Male,IT,Software Engineer,4970,2,No,4,3,2,No
+1570,30,Male,Research & Development,Research Director,6230,1,No,4,3,25,No
+1571,28,Male,Research & Development,Research Director,6820,4,No,3,3,28,No
+1572,50,Male,Research & Development,Lab Technician,5850,10,No,2,3,12,No
+1573,34,Female,Sales,Sales Representative,6020,5,Yes,4,1,5,No
+1574,41,Male,Sales,Sales Manager,11390,11,Yes,2,2,17,No
+1575,30,Female,Sales,Sales Manager,8410,0,Yes,2,2,27,Yes
+1576,36,Male,Research & Development,Lab Technician,3820,2,No,3,4,6,No
+1577,36,Male,IT,Software Engineer,5240,6,No,1,3,15,Yes
+1578,30,Male,Finance,Finance Manager,8540,4,No,3,3,1,No
+1579,46,Male,IT,IT Manager,9140,3,No,3,3,22,No
+1580,23,Male,Finance,Finance Manager,8800,1,Yes,4,1,16,Yes
+1581,44,Female,Human Resources,HR Manager,10820,11,No,2,3,28,No
+1582,60,Male,IT,Support Analyst,11370,20,Yes,4,3,9,No
+1583,31,Female,Research & Development,Research Director,7790,6,No,2,3,11,No
+1584,38,Female,Sales,Sales Executive,2520,2,No,1,2,29,Yes
+1585,24,Female,Sales,Sales Manager,6520,1,No,3,3,11,No
+1586,38,Male,IT,Support Analyst,5330,4,No,2,3,24,Yes
+1587,22,Female,Sales,Sales Executive,4400,1,No,3,3,13,No
+1588,44,Male,IT,Software Engineer,4860,11,Yes,2,3,29,Yes
+1589,34,Female,Research & Development,Research Director,8850,4,No,4,3,18,No
+1590,21,Female,Sales,Sales Executive,1800,0,No,2,1,8,No
+1591,26,Male,Research & Development,Lab Technician,1800,2,No,4,3,4,No
+1592,23,Male,Research & Development,Research Scientist,1890,2,No,3,1,23,No
+1593,35,Female,Sales,Sales Representative,4550,5,No,4,2,25,No
+1594,46,Female,Sales,Sales Manager,12460,13,No,2,4,29,No
+1595,34,Female,Research & Development,Research Director,8610,7,No,2,3,16,No
+1596,27,Female,Research & Development,Lab Technician,3410,3,No,1,3,7,No
+1597,30,Female,IT,IT Manager,10290,5,Yes,1,4,15,No
+1598,39,Male,Sales,Sales Representative,4840,1,Yes,4,3,11,No
+1599,19,Male,Research & Development,Research Director,7980,0,No,4,2,19,No
+1600,43,Female,Research & Development,Lab Technician,1800,0,No,1,3,18,No
+1601,41,Male,Finance,Accountant,1800,3,No,2,3,27,Yes
+1602,19,Male,Sales,Sales Executive,2560,0,No,3,2,25,No
+1603,48,Female,Sales,Sales Representative,5200,10,No,3,4,20,No
+1604,23,Female,Sales,Sales Representative,2230,2,No,4,4,2,No
+1605,36,Male,Sales,Sales Executive,3670,7,Yes,3,2,2,No
+1606,48,Female,Sales,Sales Representative,2910,4,Yes,1,1,13,No
+1607,22,Female,Sales,Sales Manager,8010,1,No,3,4,23,No
+1608,21,Female,Sales,Sales Manager,8790,1,Yes,1,3,5,Yes
+1609,27,Male,Sales,Sales Manager,6570,1,No,2,4,7,No
+1610,27,Female,Research & Development,Lab Technician,6510,4,No,2,2,13,No
+1611,36,Female,Human Resources,HR Executive,4580,0,Yes,4,4,29,No
+1612,33,Male,Research & Development,Research Director,8060,3,No,3,2,3,No
+1613,33,Male,Sales,Sales Executive,2930,0,No,4,3,23,No
+1614,33,Male,Sales,Sales Manager,10370,2,No,4,4,27,No
+1615,36,Male,Sales,Sales Representative,3350,7,No,3,3,26,No
+1616,30,Female,Sales,Sales Representative,3150,5,No,2,4,6,No
+1617,40,Male,Research & Development,Research Director,7840,4,No,3,3,23,Yes
+1618,37,Female,IT,Software Engineer,1800,2,No,4,2,28,No
+1619,28,Male,IT,IT Manager,8860,1,No,4,3,20,No
+1620,54,Male,Sales,Sales Executive,6950,15,No,1,3,22,Yes
+1621,26,Male,Sales,Sales Manager,7940,1,No,4,3,28,No
+1622,44,Male,Sales,Sales Executive,5800,10,No,2,2,28,No
+1623,31,Female,Research & Development,Lab Technician,2820,2,No,4,4,14,No
+1624,41,Male,Research & Development,Research Director,10690,3,No,4,3,6,No
+1625,42,Male,Human Resources,HR Executive,5430,10,No,1,1,26,Yes
+1626,45,Female,Sales,Sales Executive,2170,3,No,3,3,7,Yes
+1627,50,Male,Sales,Sales Executive,5230,15,No,3,3,19,No
+1628,30,Male,Human Resources,HR Manager,7110,2,No,2,3,15,No
+1629,60,Female,Research & Development,Lab Technician,9160,20,No,3,2,22,No
+1630,41,Female,Research & Development,Research Scientist,5290,8,No,1,3,8,No
+1631,30,Female,Finance,Financial Analyst,4510,5,No,3,3,9,Yes
+1632,25,Male,Sales,Sales Representative,2500,2,Yes,3,4,21,Yes
+1633,59,Female,Sales,Sales Representative,9210,19,No,1,3,8,No
+1634,53,Male,Research & Development,Research Director,12000,12,No,4,2,2,Yes
+1635,37,Male,Research & Development,Research Scientist,1980,4,Yes,4,4,2,Yes
+1636,45,Female,Finance,Accountant,3400,1,No,4,2,5,Yes
+1637,50,Male,Finance,Accountant,4060,3,No,4,1,23,No
+1638,39,Female,Research & Development,Research Scientist,4960,9,No,2,3,27,No
+1639,34,Female,IT,IT Manager,11350,7,No,1,3,28,No
+1640,37,Female,Human Resources,HR Executive,2570,0,No,1,3,8,No
+1641,45,Male,Sales,Sales Executive,2970,5,Yes,1,2,13,Yes
+1642,38,Female,Research & Development,Research Director,10170,4,No,2,3,26,No
+1643,26,Male,Research & Development,Lab Technician,5440,1,No,3,3,11,Yes
+1644,45,Female,Research & Development,Lab Technician,1800,0,No,2,2,24,No
+1645,22,Male,Sales,Sales Representative,2710,1,Yes,4,3,7,Yes
+1646,31,Female,Sales,Sales Executive,5400,5,No,4,4,23,No
+1647,49,Male,IT,Software Engineer,7560,13,No,1,4,14,Yes
+1648,40,Female,IT,Software Engineer,4960,3,Yes,1,3,28,Yes
+1649,40,Female,IT,Support Analyst,7320,9,Yes,3,4,1,No
+1650,39,Male,Research & Development,Research Scientist,3040,10,Yes,4,3,17,No
+1651,47,Female,Research & Development,Research Scientist,7040,11,Yes,1,4,3,Yes
+1652,37,Female,Sales,Sales Representative,1800,3,Yes,4,4,1,Yes
+1653,20,Female,Research & Development,Research Director,6090,0,Yes,2,1,3,Yes
+1654,40,Female,IT,Support Analyst,2480,5,No,4,2,9,No
+1655,19,Male,IT,Software Engineer,3200,0,Yes,1,3,10,Yes
+1656,19,Male,Finance,Financial Analyst,1800,0,No,2,3,12,No
+1657,52,Male,Sales,Sales Executive,4880,7,No,4,4,25,Yes
+1658,47,Female,IT,IT Manager,5560,1,No,1,4,9,No
+1659,33,Male,Sales,Sales Manager,11090,2,Yes,4,2,4,No
+1660,37,Female,Research & Development,Research Director,7340,2,No,1,3,15,No
+1661,38,Male,Sales,Sales Executive,3740,4,Yes,1,2,6,Yes
+1662,47,Male,Research & Development,Lab Technician,2970,7,Yes,3,3,25,No
+1663,31,Female,Research & Development,Lab Technician,1950,1,No,4,3,2,No
+1664,30,Male,Research & Development,Lab Technician,4440,0,No,2,2,15,No
+1665,32,Female,Research & Development,Research Scientist,4130,4,No,1,3,1,No
+1666,39,Female,IT,IT Manager,6400,2,No,1,3,26,No
+1667,40,Female,Research & Development,Research Director,8980,7,No,3,4,25,No
+1668,34,Male,Research & Development,Research Scientist,3530,4,No,1,4,1,No
+1669,45,Male,Sales,Sales Representative,8610,11,No,4,3,27,No
+1670,28,Female,Research & Development,Research Director,7630,1,No,4,4,1,No
+1671,37,Male,IT,IT Manager,11020,9,Yes,4,4,3,No
+1672,31,Female,Finance,Finance Manager,10660,5,Yes,2,3,14,No
+1673,28,Male,Research & Development,Lab Technician,6680,2,No,2,3,20,No
+1674,49,Male,IT,IT Manager,10050,5,No,4,3,15,No
+1675,35,Male,IT,Support Analyst,1800,2,No,4,2,18,No
+1676,28,Female,Sales,Sales Executive,1970,3,No,2,3,7,No
+1677,38,Male,Sales,Sales Manager,10670,2,No,4,3,3,No
+1678,28,Male,Human Resources,HR Manager,8740,2,Yes,4,1,10,No
+1679,43,Male,Research & Development,Research Scientist,1800,1,No,4,1,13,Yes
+1680,45,Female,Finance,Finance Manager,9600,9,No,4,3,27,No
+1681,47,Male,Research & Development,Research Director,9360,8,No,3,4,26,No
+1682,28,Male,IT,Support Analyst,2930,3,No,2,3,27,No
+1683,36,Female,IT,Software Engineer,5690,7,No,3,3,11,No
+1684,55,Male,Sales,Sales Manager,11690,10,No,1,2,5,No
+1685,36,Male,IT,IT Manager,10440,3,Yes,4,4,13,No
+1686,49,Female,Research & Development,Research Scientist,1800,4,Yes,3,2,28,No
+1687,52,Male,Sales,Sales Representative,5810,9,Yes,2,4,27,Yes
+1688,25,Female,Sales,Sales Representative,2500,1,No,1,3,17,No
+1689,49,Male,Research & Development,Research Director,8140,7,No,1,3,25,No
+1690,45,Female,Human Resources,HR Manager,9700,3,No,4,2,17,No
+1691,46,Male,Sales,Sales Executive,1800,3,No,4,4,28,Yes
+1692,53,Female,IT,IT Manager,9890,14,No,4,3,3,No
+1693,42,Female,Sales,Sales Executive,8430,11,Yes,2,3,5,No
+1694,38,Male,IT,Support Analyst,5020,6,No,2,2,4,No
+1695,43,Male,Sales,Sales Representative,5960,7,No,1,3,11,No
+1696,35,Female,Sales,Sales Executive,4770,1,No,2,2,3,No
+1697,42,Male,Sales,Sales Manager,7180,5,Yes,1,2,6,No
+1698,19,Male,Research & Development,Research Director,9540,0,No,3,3,9,No
+1699,54,Female,Research & Development,Research Scientist,8090,17,Yes,3,3,16,No
+1700,33,Male,Research & Development,Research Scientist,3620,1,No,4,2,13,No
+1701,43,Female,IT,IT Manager,11900,10,No,3,1,25,No
+1702,41,Female,Research & Development,Lab Technician,4090,2,Yes,3,3,14,Yes
+1703,39,Female,Research & Development,Research Scientist,4810,9,Yes,2,3,10,No
+1704,39,Male,Research & Development,Lab Technician,3120,2,No,4,1,29,No
+1705,38,Male,IT,Software Engineer,4980,7,No,2,3,14,No
+1706,23,Female,Research & Development,Research Director,9720,2,No,3,3,25,No
+1707,33,Female,IT,Support Analyst,1800,0,Yes,4,3,8,No
+1708,49,Female,Finance,Financial Analyst,4620,0,No,4,1,3,No
+1709,28,Female,Research & Development,Research Director,6750,2,Yes,4,3,4,No
+1710,28,Male,Research & Development,Lab Technician,6410,2,No,3,3,13,No
+1711,57,Male,Sales,Sales Manager,13990,18,No,1,4,3,No
+1712,49,Male,Finance,Finance Manager,11420,4,No,1,4,23,No
+1713,52,Male,IT,IT Manager,7170,0,No,4,4,7,No
+1714,38,Male,IT,IT Manager,12670,8,Yes,4,1,20,No
+1715,40,Male,Sales,Sales Manager,10060,6,No,3,3,8,No
+1716,45,Male,Research & Development,Research Director,10380,7,No,2,4,7,No
+1717,43,Male,Finance,Finance Manager,10760,8,No,2,3,10,No
+1718,37,Female,Sales,Sales Representative,1800,8,Yes,2,4,15,Yes
+1719,24,Male,IT,Software Engineer,1800,1,No,4,2,4,No
+1720,31,Female,Research & Development,Lab Technician,1800,2,No,2,3,9,No
+1721,24,Female,Sales,Sales Manager,8280,2,No,4,3,14,No
+1722,52,Male,Research & Development,Research Scientist,5060,9,No,4,4,16,No
+1723,34,Male,Sales,Sales Representative,3750,0,Yes,4,3,15,Yes
+1724,36,Male,Human Resources,HR Executive,4960,6,No,4,1,27,No
+1725,40,Female,IT,Support Analyst,6290,6,No,2,3,14,No
+1726,38,Male,Sales,Sales Executive,1800,0,No,2,3,9,No
+1727,42,Male,Research & Development,Research Director,9320,4,Yes,4,2,14,No
+1728,32,Male,IT,Software Engineer,3030,4,No,1,2,3,No
+1729,24,Male,Sales,Sales Representative,1800,2,Yes,2,4,29,No
+1730,54,Male,Research & Development,Lab Technician,3680,12,No,2,4,9,No
+1731,31,Female,IT,IT Manager,8630,4,Yes,4,3,29,No
+1732,33,Male,Research & Development,Research Scientist,2710,5,No,4,3,13,No
+1733,30,Female,Sales,Sales Manager,7330,2,Yes,4,4,20,No
+1734,32,Male,Finance,Financial Analyst,2650,5,Yes,3,1,27,No
+1735,38,Male,IT,IT Manager,8080,7,No,2,4,18,No
+1736,44,Female,Research & Development,Research Director,12050,1,Yes,3,3,21,No
+1737,28,Male,Research & Development,Lab Technician,3510,3,No,3,3,29,Yes
+1738,40,Male,Research & Development,Research Scientist,3390,9,No,1,1,3,No
+1739,31,Female,Research & Development,Research Director,9110,6,Yes,4,3,12,No
+1740,48,Female,Sales,Sales Executive,4430,6,Yes,3,3,29,No
+1741,26,Male,Sales,Sales Representative,1800,0,No,4,3,15,No
+1742,38,Male,Sales,Sales Representative,5670,5,Yes,4,3,20,Yes
+1743,44,Male,Sales,Sales Executive,1800,1,No,1,4,22,Yes
+1744,25,Male,Sales,Sales Executive,3900,2,Yes,3,2,16,No
+1745,38,Female,Human Resources,HR Executive,4010,7,No,4,2,13,No
+1746,39,Male,Research & Development,Research Scientist,3160,6,Yes,1,2,16,Yes
+1747,30,Female,Research & Development,Research Scientist,8610,4,Yes,3,3,16,No
+1748,35,Female,IT,Support Analyst,3450,6,Yes,3,4,6,Yes
+1749,46,Female,Sales,Sales Manager,7070,6,Yes,1,3,1,No
+1750,40,Female,Research & Development,Lab Technician,2620,3,No,1,2,18,No
+1751,33,Male,Sales,Sales Representative,2850,6,No,3,3,19,Yes
+1752,35,Male,Research & Development,Research Director,10360,4,Yes,3,3,3,No
+1753,41,Male,Sales,Sales Manager,10660,8,Yes,4,3,11,No
+1754,49,Female,Sales,Sales Representative,2560,6,No,1,3,28,No
+1755,44,Male,Sales,Sales Representative,8620,11,Yes,2,4,26,No
+1756,44,Male,Research & Development,Research Director,8690,5,No,3,2,3,No
+1757,51,Female,IT,Support Analyst,3650,10,No,4,2,27,No
+1758,23,Male,Research & Development,Lab Technician,4400,1,Yes,3,1,14,No
+1759,24,Female,IT,Software Engineer,3740,1,No,3,1,15,Yes
+1760,19,Male,Sales,Sales Representative,1800,0,Yes,2,3,7,No
+1761,45,Male,Research & Development,Research Director,6680,3,No,3,1,12,No
+1762,19,Female,Research & Development,Research Director,7190,0,No,2,2,23,Yes
+1763,37,Male,Sales,Sales Manager,6730,1,Yes,4,4,1,Yes
+1764,44,Female,Research & Development,Lab Technician,4860,5,No,3,4,24,No
+1765,24,Male,Research & Development,Lab Technician,3490,2,Yes,3,3,20,Yes
+1766,31,Female,IT,IT Manager,5940,1,Yes,4,1,17,No
+1767,35,Female,Sales,Sales Manager,6740,3,No,1,4,16,No
+1768,44,Female,IT,Software Engineer,4610,8,Yes,2,4,8,Yes
+1769,23,Female,Research & Development,Research Director,9390,0,Yes,4,3,11,No
+1770,40,Male,Research & Development,Research Scientist,3690,7,No,4,3,27,No
+1771,43,Male,Sales,Sales Representative,5890,8,No,2,3,23,No
+1772,38,Female,IT,IT Manager,7080,2,No,4,2,25,No
+1773,39,Male,Sales,Sales Manager,10960,9,Yes,4,2,21,No
+1774,48,Female,Research & Development,Research Scientist,6030,14,No,2,2,1,No
+1775,39,Female,Research & Development,Research Scientist,5940,9,Yes,1,4,2,Yes
+1776,37,Male,Finance,Accountant,1800,2,No,2,3,3,No
+1777,34,Male,Research & Development,Research Scientist,1920,2,No,4,4,21,Yes
+1778,43,Male,Finance,Financial Analyst,7590,7,No,4,4,18,No
+1779,34,Male,Sales,Sales Manager,10740,6,No,1,2,16,No
+1780,43,Male,Human Resources,HR Manager,5510,0,No,4,3,25,No
+1781,38,Male,Research & Development,Lab Technician,4830,2,Yes,2,3,22,Yes
+1782,47,Male,Research & Development,Lab Technician,5030,9,No,2,3,20,No
+1783,30,Female,Human Resources,HR Manager,9780,1,No,3,2,18,No
+1784,38,Male,Research & Development,Research Director,6010,2,No,2,3,8,No
+1785,40,Female,Research & Development,Research Director,10450,10,Yes,3,3,3,No
+1786,41,Female,Human Resources,HR Executive,3990,7,No,1,3,14,No
+1787,47,Female,Sales,Sales Executive,4530,10,No,2,1,19,No
+1788,41,Female,Research & Development,Research Scientist,1800,1,No,2,1,22,No
+1789,45,Female,Research & Development,Lab Technician,6630,4,Yes,4,2,23,No
+1790,55,Female,Sales,Sales Representative,3030,2,Yes,1,2,3,Yes
+1791,45,Female,Research & Development,Research Director,7880,3,No,1,4,24,Yes
+1792,27,Male,Human Resources,HR Manager,5210,1,No,4,3,8,No
+1793,24,Female,Sales,Sales Representative,4110,0,Yes,2,2,5,Yes
+1794,43,Male,Research & Development,Research Scientist,7000,9,No,2,4,12,Yes
+1795,34,Female,Sales,Sales Executive,2800,2,Yes,2,3,9,No
+1796,40,Female,Research & Development,Lab Technician,3210,9,No,3,3,27,No
+1797,35,Female,Sales,Sales Manager,8290,0,No,4,3,19,No
+1798,49,Female,Sales,Sales Executive,4020,5,No,3,3,7,No
+1799,48,Male,Research & Development,Lab Technician,1800,4,No,4,3,14,No
+1800,27,Male,Research & Development,Research Director,11240,2,Yes,2,3,17,Yes
+1801,40,Male,Sales,Sales Manager,10450,6,No,3,4,5,No
+1802,34,Male,Finance,Financial Analyst,2200,4,No,3,4,6,No
+1803,25,Male,Sales,Sales Manager,6510,1,Yes,2,3,26,Yes
+1804,43,Female,Research & Development,Research Scientist,4900,4,No,4,4,7,No
+1805,36,Male,Sales,Sales Representative,6160,6,No,1,3,26,No
+1806,41,Female,Research & Development,Research Scientist,4300,3,No,3,4,5,No
+1807,59,Male,Research & Development,Lab Technician,7720,14,No,3,1,19,No
+1808,49,Female,Research & Development,Research Scientist,4440,8,No,4,2,17,No
+1809,47,Male,Research & Development,Research Scientist,6570,3,No,4,3,21,No
+1810,33,Female,Research & Development,Research Scientist,3650,5,Yes,2,3,27,Yes
+1811,26,Female,Research & Development,Research Director,8460,2,No,2,3,12,Yes
+1812,48,Female,Human Resources,HR Manager,10940,9,No,3,1,28,No
+1813,34,Male,Sales,Sales Executive,2380,1,No,3,3,17,No
+1814,37,Female,Sales,Sales Representative,4950,4,No,4,2,10,No
+1815,34,Male,Sales,Sales Manager,11130,4,Yes,1,3,1,No
+1816,38,Female,Research & Development,Research Director,5390,4,No,4,1,27,No
+1817,59,Male,Research & Development,Research Director,9410,7,Yes,3,3,7,No
+1818,34,Male,Research & Development,Lab Technician,4730,1,No,2,3,10,No
+1819,34,Male,Research & Development,Lab Technician,5920,4,No,1,3,27,No
+1820,39,Female,Sales,Sales Representative,4350,8,Yes,2,3,20,No
+1821,40,Male,Research & Development,Research Director,10450,6,Yes,2,3,29,Yes
+1822,26,Female,Sales,Sales Representative,3110,1,No,4,2,8,No
+1823,21,Male,Research & Development,Lab Technician,2730,0,No,3,3,23,Yes
+1824,32,Male,Human Resources,HR Executive,2190,2,No,3,3,7,Yes
+1825,35,Male,Human Resources,HR Executive,5000,3,No,3,3,27,No
+1826,30,Male,Sales,Sales Executive,4650,1,Yes,1,2,4,Yes
+1827,28,Female,Research & Development,Research Director,10580,2,Yes,1,4,1,No
+1828,28,Female,Finance,Financial Analyst,3560,2,No,1,3,11,No
+1829,33,Male,Sales,Sales Manager,9010,4,No,3,4,1,No
+1830,36,Female,Human Resources,HR Manager,11480,7,No,3,3,9,No
+1831,22,Female,Research & Development,Research Director,12890,1,No,1,3,14,No
+1832,32,Female,Research & Development,Research Scientist,3460,4,No,1,3,29,Yes
+1833,40,Female,Research & Development,Lab Technician,3040,2,Yes,2,4,19,No
+1834,36,Male,Sales,Sales Representative,5850,2,No,3,4,28,No
+1835,25,Female,Research & Development,Research Director,6770,3,Yes,4,3,10,Yes
+1836,34,Male,Sales,Sales Executive,1800,6,No,3,1,11,No
+1837,37,Male,IT,Support Analyst,5960,6,No,2,2,18,No
+1838,44,Male,IT,Software Engineer,7870,10,Yes,2,1,13,No
+1839,22,Female,Research & Development,Research Director,9880,1,No,4,4,14,No
+1840,43,Male,Research & Development,Research Director,12600,11,No,3,4,24,No
+1841,33,Male,Research & Development,Lab Technician,5820,5,No,3,4,1,No
+1842,39,Female,Finance,Finance Manager,9380,9,No,1,4,7,No
+1843,43,Female,Sales,Sales Representative,5110,3,Yes,2,3,2,No
+1844,29,Male,Research & Development,Research Director,6680,2,No,2,3,8,No
+1845,29,Male,Research & Development,Lab Technician,1800,1,No,2,4,18,No
+1846,36,Male,IT,IT Manager,7530,1,No,4,3,5,No
+1847,43,Male,IT,IT Manager,7190,5,Yes,2,4,29,Yes
+1848,32,Female,Research & Development,Research Scientist,1800,2,Yes,4,3,29,Yes
+1849,24,Female,Sales,Sales Executive,2200,2,No,1,3,15,No
+1850,30,Male,Human Resources,HR Manager,7550,2,Yes,1,1,5,No
+1851,40,Male,Research & Development,Lab Technician,3400,2,No,4,3,24,No
+1852,47,Male,Sales,Sales Representative,3220,7,No,4,2,4,No
+1853,32,Female,Human Resources,HR Executive,2260,2,No,4,4,2,No
+1854,34,Female,Research & Development,Research Director,9210,6,Yes,3,2,2,Yes
+1855,35,Male,Research & Development,Research Scientist,4690,6,No,1,3,11,No
+1856,35,Male,Sales,Sales Manager,10810,8,No,3,3,27,No
+1857,28,Female,Research & Development,Research Director,9980,4,No,2,3,26,No
+1858,33,Male,Sales,Sales Executive,4150,4,No,3,3,28,No
+1859,39,Male,Research & Development,Lab Technician,4170,3,Yes,4,3,29,No
+1860,38,Female,Finance,Finance Manager,10150,5,No,1,1,29,No
+1861,37,Male,Research & Development,Research Scientist,3460,3,No,3,2,19,No
+1862,28,Male,Sales,Sales Executive,3440,2,Yes,4,1,15,Yes
+1863,32,Male,Research & Development,Lab Technician,2740,5,Yes,2,2,16,Yes
+1864,30,Male,Finance,Financial Analyst,4160,4,No,2,2,27,Yes
+1865,46,Male,IT,Support Analyst,5940,6,Yes,3,2,25,Yes
+1866,50,Female,Human Resources,HR Executive,3130,5,Yes,3,3,5,Yes
+1867,40,Male,Finance,Financial Analyst,4530,0,No,4,3,19,No
+1868,51,Female,IT,Software Engineer,6220,14,No,3,3,15,No
+1869,34,Male,Human Resources,HR Executive,6080,6,No,2,3,25,No
+1870,34,Male,Research & Development,Lab Technician,6670,5,No,4,1,3,No
+1871,25,Female,Sales,Sales Manager,8510,2,No,1,3,25,Yes
+1872,39,Female,IT,Software Engineer,2570,2,No,1,4,6,No
+1873,33,Male,Human Resources,HR Executive,4810,5,Yes,3,2,11,No
+1874,37,Male,Finance,Finance Manager,7880,3,Yes,4,3,2,Yes
+1875,41,Male,Research & Development,Research Scientist,4030,9,Yes,1,3,8,Yes
+1876,34,Male,IT,Support Analyst,5070,3,No,2,3,8,No
+1877,27,Female,Sales,Sales Representative,1800,2,No,1,2,12,No
+1878,36,Male,Finance,Accountant,4860,3,Yes,2,4,5,Yes
+1879,36,Male,Finance,Accountant,2620,4,No,2,3,23,No
+1880,37,Male,Sales,Sales Executive,6500,8,No,4,4,29,Yes
+1881,43,Male,Research & Development,Lab Technician,5590,12,No,4,3,28,No
+1882,35,Female,Finance,Finance Manager,10940,2,Yes,3,3,23,Yes
+1883,34,Male,Finance,Finance Manager,8680,6,No,3,2,24,No
+1884,52,Female,Human Resources,HR Manager,9230,16,No,4,3,6,No
+1885,46,Female,Sales,Sales Representative,9210,7,No,3,2,16,No
+1886,36,Male,Sales,Sales Manager,9170,5,No,2,3,13,No
+1887,28,Female,Sales,Sales Representative,3610,4,No,1,4,22,No
+1888,33,Female,Finance,Financial Analyst,4100,5,No,4,3,9,No
+1889,40,Female,IT,Support Analyst,3950,6,Yes,1,3,9,No
+1890,44,Female,Research & Development,Research Director,11490,11,Yes,4,3,4,No
+1891,58,Male,IT,Support Analyst,4880,11,No,2,3,9,No
+1892,35,Male,Finance,Accountant,7750,6,No,1,3,8,No
+1893,38,Male,Research & Development,Lab Technician,4330,9,No,2,3,5,No
+1894,34,Male,IT,IT Manager,9140,2,Yes,1,4,12,Yes
+1895,38,Female,Sales,Sales Representative,7110,8,Yes,4,3,25,No
+1896,33,Male,Research & Development,Research Director,7500,1,No,4,1,24,No
+1897,27,Male,Sales,Sales Manager,9480,2,No,3,3,22,No
+1898,46,Male,Sales,Sales Executive,4570,9,No,2,2,22,No
+1899,38,Male,Research & Development,Research Scientist,3560,8,No,4,3,3,No
+1900,48,Male,Sales,Sales Manager,7890,5,No,2,3,13,No
+1901,32,Male,Research & Development,Research Director,11080,6,Yes,3,1,1,No
+1902,39,Female,Sales,Sales Executive,6670,8,No,4,4,1,No
+1903,43,Male,IT,Software Engineer,4650,11,No,4,2,13,No
+1904,20,Male,Sales,Sales Manager,9060,0,No,4,4,29,No
+1905,25,Female,Sales,Sales Manager,6770,2,No,4,1,24,Yes
+1906,44,Female,Sales,Sales Executive,4700,6,No,2,2,21,No
+1907,38,Female,Research & Development,Research Director,11450,9,No,4,3,18,No
+1908,21,Male,IT,IT Manager,4690,1,Yes,3,3,24,Yes
+1909,30,Female,IT,IT Manager,8770,1,No,4,1,29,No
+1910,28,Female,IT,IT Manager,8320,4,No,4,3,22,No
+1911,33,Female,Human Resources,HR Executive,1800,3,No,2,3,5,No
+1912,51,Female,Research & Development,Research Scientist,6090,8,No,2,3,16,No
+1913,32,Female,Research & Development,Research Director,7940,0,No,2,3,27,No
+1914,55,Male,Sales,Sales Executive,5920,9,Yes,4,3,22,Yes
+1915,35,Female,IT,IT Manager,9310,7,Yes,4,1,20,No
+1916,31,Female,Research & Development,Research Director,7430,3,Yes,3,2,23,No
+1917,51,Female,Human Resources,HR Executive,1800,1,No,1,2,22,No
+1918,46,Female,Sales,Sales Representative,5650,11,No,3,4,21,No
+1919,49,Male,Research & Development,Lab Technician,3120,7,No,1,2,22,No
+1920,54,Male,Sales,Sales Executive,2440,2,No,3,3,25,No
+1921,47,Female,Research & Development,Lab Technician,6290,10,No,4,3,26,No
+1922,48,Female,IT,Software Engineer,4650,3,No,3,3,23,No
+1923,22,Female,Research & Development,Research Scientist,3440,1,Yes,3,3,23,No
+1924,30,Male,Human Resources,HR Executive,3550,2,No,4,2,1,No
+1925,41,Male,Sales,Sales Manager,8020,3,Yes,3,2,25,Yes
+1926,39,Female,Research & Development,Research Scientist,5190,4,No,1,3,18,Yes
+1927,44,Female,Research & Development,Research Scientist,5540,4,No,4,2,23,No
+1928,33,Male,Research & Development,Lab Technician,2680,3,No,2,4,2,No
+1929,47,Male,Sales,Sales Executive,4370,8,No,4,2,22,No
+1930,55,Female,Human Resources,HR Manager,8860,9,No,1,3,10,Yes
+1931,43,Female,Finance,Finance Manager,7340,1,Yes,3,3,25,No
+1932,45,Female,IT,Support Analyst,4050,7,No,1,3,26,Yes
+1933,42,Male,Sales,Sales Executive,8970,11,No,3,3,17,No
+1934,46,Male,Research & Development,Research Scientist,8380,12,No,3,2,20,No
+1935,39,Male,Research & Development,Lab Technician,1800,4,Yes,4,3,18,Yes
+1936,33,Male,Research & Development,Lab Technician,5250,5,No,1,2,6,Yes
+1937,39,Female,Sales,Sales Manager,7750,2,No,4,1,4,No
+1938,38,Female,IT,Support Analyst,2060,7,No,2,4,19,Yes
+1939,24,Female,Research & Development,Research Scientist,2860,0,Yes,4,4,18,Yes
+1940,40,Male,Finance,Financial Analyst,1800,1,No,4,4,15,No
+1941,38,Male,Sales,Sales Representative,4860,6,No,1,3,14,No
+1942,39,Female,Research & Development,Lab Technician,4540,4,Yes,4,2,18,No
+1943,33,Female,Research & Development,Research Scientist,2760,4,No,4,3,16,No
+1944,42,Male,IT,IT Manager,10060,1,No,2,3,10,No
+1945,43,Male,IT,Software Engineer,3640,3,No,3,4,4,No
+1946,31,Male,Sales,Sales Manager,6280,0,No,4,4,5,No
+1947,40,Female,Research & Development,Research Director,8180,10,No,1,1,15,No
+1948,44,Male,IT,Support Analyst,6170,1,No,1,3,4,No
+1949,44,Male,Research & Development,Research Director,10090,12,No,4,3,28,No
+1950,29,Female,Sales,Sales Executive,2560,0,No,4,3,3,Yes
+1951,28,Female,Finance,Financial Analyst,3220,1,No,2,3,6,No
+1952,38,Female,IT,IT Manager,11060,7,Yes,1,4,29,Yes
+1953,28,Male,Research & Development,Research Director,6370,3,Yes,4,1,23,No
+1954,60,Male,Research & Development,Research Director,4080,1,No,1,4,11,Yes
+1955,30,Male,Finance,Finance Manager,8260,2,Yes,1,3,23,Yes
+1956,30,Male,Sales,Sales Manager,5500,1,No,2,2,12,Yes
+1957,43,Male,Finance,Financial Analyst,3310,4,No,4,3,21,No
+1958,33,Male,Finance,Financial Analyst,6550,3,No,3,1,19,No
+1959,19,Male,IT,Support Analyst,1800,0,No,4,3,22,Yes
+1960,36,Male,Human Resources,HR Manager,10400,6,No,3,3,6,No
+1961,28,Female,Human Resources,HR Manager,5750,0,No,2,3,15,No
+1962,32,Female,Research & Development,Research Scientist,8270,4,No,3,3,18,No
+1963,23,Male,Research & Development,Research Director,7510,2,No,3,4,16,No
+1964,29,Male,Sales,Sales Manager,8690,2,No,1,3,9,Yes
+1965,35,Male,Research & Development,Research Director,8830,5,Yes,4,4,14,Yes
+1966,36,Female,Human Resources,HR Manager,7800,4,Yes,4,3,11,Yes
+1967,27,Female,Research & Development,Research Director,9390,1,No,3,3,24,No
+1968,30,Female,Human Resources,HR Manager,8050,3,No,3,3,23,No
+1969,29,Male,Research & Development,Research Director,6040,0,Yes,2,2,26,No
+1970,38,Female,IT,Software Engineer,3530,6,No,3,3,18,No
+1971,35,Male,IT,IT Manager,8240,4,No,1,3,27,Yes
+1972,26,Female,Sales,Sales Manager,7890,1,Yes,4,3,6,No
+1973,42,Female,IT,Support Analyst,2630,0,No,4,4,12,No
+1974,30,Female,Research & Development,Research Scientist,2770,5,No,2,3,2,No
+1975,40,Female,Sales,Sales Manager,8870,7,No,3,4,24,No
+1976,28,Male,Sales,Sales Executive,5560,0,Yes,1,2,29,Yes
+1977,39,Male,Research & Development,Research Scientist,4560,8,No,3,2,7,No
+1978,35,Male,Research & Development,Lab Technician,4780,1,No,4,2,9,No
+1979,37,Female,Research & Development,Lab Technician,2990,4,Yes,4,3,10,No
+1980,41,Female,Sales,Sales Representative,3240,1,No,4,3,25,No
+1981,40,Male,IT,Support Analyst,4620,10,No,2,3,3,No
+1982,38,Female,Research & Development,Research Scientist,1800,6,No,4,3,2,No
+1983,38,Female,IT,Support Analyst,3760,7,No,2,1,5,No
+1984,25,Female,Sales,Sales Executive,4020,1,Yes,3,3,20,Yes
+1985,36,Female,Human Resources,HR Executive,5250,3,Yes,1,4,20,Yes
+1986,19,Male,Research & Development,Research Director,8990,0,No,1,4,19,No
+1987,19,Female,IT,Support Analyst,1800,0,No,3,3,21,Yes
+1988,34,Female,Human Resources,HR Executive,2160,1,No,3,4,12,No
+1989,34,Male,Human Resources,HR Executive,2190,5,No,4,3,1,No
+1990,50,Female,Sales,Sales Representative,3710,3,No,4,4,26,No
+1991,42,Male,IT,IT Manager,8900,1,Yes,1,3,3,No
+1992,46,Female,Research & Development,Research Scientist,2990,1,No,4,3,15,No
+1993,34,Male,IT,Software Engineer,1830,2,No,1,1,20,Yes
+1994,40,Male,IT,Support Analyst,3260,1,Yes,3,2,26,No
+1995,47,Male,Sales,Sales Executive,6310,12,No,3,3,12,No
+1996,41,Female,Sales,Sales Manager,10300,7,Yes,3,3,8,Yes
+1997,40,Male,IT,IT Manager,7690,2,Yes,1,1,6,No
+1998,37,Male,Finance,Finance Manager,7640,0,No,1,1,5,No
+1999,28,Female,Finance,Finance Manager,6870,2,No,1,3,16,No
+2000,29,Male,Research & Development,Research Scientist,2340,4,No,1,3,29,No
+2001,24,Male,IT,Support Analyst,1800,1,No,3,3,27,No
+2002,40,Female,Sales,Sales Representative,4580,6,Yes,2,1,22,Yes
+2003,34,Male,Sales,Sales Representative,3230,2,No,2,2,26,Yes
+2004,31,Female,Research & Development,Lab Technician,2800,6,No,1,2,2,Yes
+2005,40,Male,Research & Development,Research Scientist,5660,3,Yes,4,3,12,No
+2006,32,Female,IT,IT Manager,9530,1,No,4,3,12,No
+2007,46,Female,Sales,Sales Representative,7540,8,Yes,2,4,17,No
+2008,54,Male,Research & Development,Research Director,8790,5,No,1,2,29,No
+2009,41,Male,Finance,Accountant,4860,9,No,1,1,4,No
+2010,31,Female,Research & Development,Research Scientist,4480,5,No,2,4,4,No
+2011,23,Male,Research & Development,Research Director,9120,1,Yes,3,1,4,No
+2012,55,Female,Research & Development,Research Scientist,10130,17,No,4,3,11,No
+2013,41,Female,Finance,Financial Analyst,2530,5,Yes,3,1,10,Yes
+2014,26,Female,Sales,Sales Executive,2130,0,No,4,3,21,Yes
+2015,46,Female,Human Resources,HR Manager,5580,4,No,1,3,5,No
+2016,22,Female,Research & Development,Lab Technician,2000,0,Yes,2,3,25,No
+2017,33,Female,Research & Development,Lab Technician,4110,1,No,3,3,20,Yes
+2018,35,Female,Sales,Sales Executive,4410,3,No,4,3,24,No
+2019,34,Male,Research & Development,Lab Technician,6010,0,Yes,4,1,8,Yes
+2020,27,Male,Research & Development,Research Director,8450,0,No,4,3,22,No
+2021,58,Male,Research & Development,Lab Technician,4960,10,Yes,3,4,25,No
+2022,33,Male,Research & Development,Research Scientist,1800,1,No,3,3,27,No
+2023,40,Male,Human Resources,HR Manager,10700,9,Yes,4,3,25,No
+2024,37,Female,IT,Software Engineer,5260,1,Yes,3,3,6,Yes
+2025,23,Male,Research & Development,Research Director,5490,0,Yes,1,1,21,Yes
+2026,32,Male,Research & Development,Lab Technician,2230,4,No,3,2,7,No
+2027,39,Male,Finance,Financial Analyst,5100,8,No,3,3,29,No
+2028,45,Female,Sales,Sales Manager,10100,10,No,1,3,3,No
+2029,34,Male,Sales,Sales Representative,5700,6,Yes,3,3,28,No
+2030,40,Male,Finance,Accountant,3310,5,Yes,4,3,10,No
+2031,34,Female,Sales,Sales Executive,3130,2,No,2,3,1,No
+2032,42,Male,Sales,Sales Representative,2400,0,No,3,3,6,No
+2033,19,Female,Research & Development,Lab Technician,2750,0,Yes,4,2,6,Yes
+2034,42,Male,Research & Development,Research Scientist,6750,7,No,3,2,23,No
+2035,31,Male,Research & Development,Research Director,7360,6,No,4,2,1,No
+2036,32,Female,IT,Software Engineer,1800,5,No,3,2,11,No
+2037,19,Female,Research & Development,Research Director,5130,0,No,3,2,18,No
+2038,27,Male,Sales,Sales Manager,7930,3,No,2,4,1,No
+2039,42,Male,Sales,Sales Manager,8230,2,Yes,4,3,22,No
+2040,57,Male,Finance,Accountant,8670,17,No,2,3,28,No
+2041,31,Female,Research & Development,Lab Technician,4490,5,No,4,3,15,No
+2042,31,Male,Research & Development,Lab Technician,3570,3,No,1,1,23,No
+2043,41,Female,IT,IT Manager,6290,5,No,4,1,25,No
+2044,39,Female,Finance,Financial Analyst,3010,5,No,4,3,6,No
+2045,32,Male,Research & Development,Lab Technician,4350,4,No,4,3,19,No
+2046,35,Female,IT,Support Analyst,1800,1,No,2,3,1,No
+2047,33,Male,Sales,Sales Manager,8910,7,No,4,4,27,No
+2048,42,Female,Research & Development,Research Scientist,3030,4,No,4,4,24,Yes
+2049,44,Female,Research & Development,Research Scientist,3160,0,No,4,3,17,No
+2050,53,Male,Sales,Sales Executive,4270,10,No,4,2,3,No
+2051,45,Male,Sales,Sales Manager,5490,2,Yes,3,3,26,No
+2052,43,Female,Sales,Sales Representative,5690,12,No,3,3,1,No
+2053,38,Female,Sales,Sales Representative,4850,9,No,4,2,11,No
+2054,45,Male,IT,Support Analyst,6880,10,No,4,1,27,Yes
+2055,28,Female,IT,IT Manager,6490,0,No,1,1,18,Yes
+2056,56,Male,Sales,Sales Executive,7180,16,No,4,3,21,No
+2057,39,Male,Research & Development,Research Scientist,2260,2,No,4,3,27,No
+2058,50,Male,IT,Software Engineer,4870,10,No,1,4,15,Yes
+2059,30,Male,IT,Support Analyst,5900,1,No,4,3,13,No
+2060,46,Male,Research & Development,Research Director,6730,10,No,3,3,3,Yes
+2061,41,Male,IT,Support Analyst,5870,8,No,2,3,14,Yes
+2062,35,Male,Sales,Sales Executive,2150,3,No,4,3,15,No
+2063,31,Female,IT,Support Analyst,2840,1,Yes,4,3,18,No
+2064,29,Female,IT,IT Manager,6330,4,No,3,4,9,No
+2065,53,Male,Research & Development,Research Director,12830,16,No,3,2,3,No
+2066,48,Male,Sales,Sales Executive,1810,2,No,4,2,15,Yes
+2067,38,Male,Sales,Sales Executive,6140,9,No,3,4,13,No
+2068,39,Male,Human Resources,HR Executive,6410,6,Yes,3,3,1,No
+2069,30,Male,Human Resources,HR Manager,6130,2,No,3,3,4,Yes
+2070,21,Male,Sales,Sales Manager,4950,0,No,1,3,18,No
+2071,21,Male,Research & Development,Research Director,9160,0,No,2,2,13,No
+2072,32,Male,Finance,Accountant,6350,3,Yes,4,2,20,Yes
+2073,36,Male,Sales,Sales Manager,9020,5,Yes,1,3,16,Yes
+2074,26,Male,Sales,Sales Representative,1800,2,No,3,3,18,No
+2075,44,Female,Sales,Sales Representative,1800,0,Yes,1,4,12,No
+2076,42,Female,Research & Development,Lab Technician,6750,9,No,3,2,18,No
+2077,38,Female,Research & Development,Lab Technician,6690,5,No,4,4,2,No
+2078,21,Male,IT,IT Manager,7220,0,No,3,2,18,No
+2079,35,Male,Sales,Sales Executive,2580,7,No,4,1,1,No
+2080,37,Female,Sales,Sales Executive,6090,6,No,4,4,25,No
+2081,26,Female,Finance,Finance Manager,5330,0,No,1,3,26,No
+2082,19,Female,Sales,Sales Representative,1800,0,No,1,3,25,No
+2083,54,Female,Sales,Sales Executive,5600,13,No,1,3,21,No
+2084,43,Female,Research & Development,Research Scientist,3990,8,No,4,2,9,No
+2085,34,Male,Sales,Sales Manager,9200,3,Yes,2,4,21,Yes
+2086,51,Male,Research & Development,Research Director,10090,13,Yes,3,1,28,No
+2087,47,Male,Research & Development,Research Scientist,4880,7,Yes,2,3,25,Yes
+2088,41,Male,Research & Development,Research Scientist,4710,2,Yes,4,2,20,No
+2089,39,Male,Research & Development,Research Scientist,4400,1,No,1,1,27,Yes
+2090,44,Male,Human Resources,HR Executive,7990,11,No,4,3,1,No
+2091,50,Female,Research & Development,Lab Technician,3120,4,No,3,4,15,Yes
+2092,38,Female,Sales,Sales Executive,1800,6,Yes,4,4,13,Yes
+2093,35,Female,Human Resources,HR Manager,8340,2,Yes,3,4,29,Yes
+2094,42,Male,Research & Development,Research Scientist,4040,4,Yes,2,2,18,No
+2095,19,Male,Sales,Sales Representative,2850,0,Yes,4,3,20,Yes
+2096,38,Male,Research & Development,Research Director,6820,0,Yes,2,4,23,Yes
+2097,33,Female,Sales,Sales Executive,3110,0,Yes,1,3,23,Yes
+2098,37,Female,IT,Support Analyst,1800,1,No,2,3,9,No
+2099,35,Male,Sales,Sales Executive,5580,6,Yes,2,3,7,No
+2100,40,Male,Sales,Sales Manager,11080,3,Yes,1,3,12,No
+2101,38,Male,IT,Software Engineer,3910,4,Yes,2,3,20,No
+2102,38,Male,IT,IT Manager,9430,6,No,1,4,5,No
+2103,36,Female,IT,Software Engineer,4680,4,No,4,3,29,No
+2104,41,Male,Human Resources,HR Executive,6470,10,No,2,3,7,No
+2105,32,Female,Research & Development,Lab Technician,4900,5,No,3,3,11,Yes
+2106,46,Female,Research & Development,Research Director,11580,12,No,4,2,24,No
+2107,22,Male,Research & Development,Research Director,7000,0,Yes,4,2,28,No
+2108,39,Male,Research & Development,Research Director,13040,10,No,1,3,10,No
+2109,41,Female,Finance,Accountant,3800,10,No,2,2,17,No
+2110,26,Female,Sales,Sales Executive,4790,2,No,4,3,23,No
+2111,33,Female,IT,Support Analyst,3040,6,No,4,3,27,No
+2112,49,Male,Sales,Sales Executive,4120,3,No,4,3,28,Yes
+2113,36,Male,Sales,Sales Manager,8540,8,No,1,4,11,No
+2114,29,Male,Finance,Financial Analyst,1800,1,Yes,1,4,29,No
+2115,19,Male,Sales,Sales Representative,1800,0,No,4,1,21,No
+2116,40,Male,Research & Development,Lab Technician,1800,0,No,4,4,28,Yes
+2117,38,Male,Finance,Financial Analyst,6700,7,Yes,2,3,9,No
+2118,42,Male,Human Resources,HR Manager,8740,7,No,1,3,1,No
+2119,55,Male,Research & Development,Research Director,8590,7,No,2,3,26,No
+2120,37,Male,IT,Support Analyst,1800,2,Yes,3,3,22,Yes
+2121,38,Female,Finance,Finance Manager,8650,4,Yes,1,3,14,No
+2122,31,Male,Finance,Accountant,3020,2,Yes,2,3,27,No
+2123,36,Female,Sales,Sales Manager,9230,3,No,3,1,18,No
+2124,37,Female,Sales,Sales Executive,4230,9,Yes,1,4,23,No
+2125,44,Male,Research & Development,Research Director,7170,5,No,3,3,3,No
+2126,42,Female,Sales,Sales Representative,5510,10,No,4,3,21,No
+2127,30,Male,IT,Software Engineer,4370,2,No,4,1,8,No
+2128,33,Male,IT,Support Analyst,5460,6,Yes,4,2,12,No
+2129,49,Male,Sales,Sales Representative,4420,11,No,2,2,27,Yes
+2130,28,Male,Sales,Sales Executive,2930,4,No,4,4,12,No
+2131,44,Male,Research & Development,Research Director,10790,9,No,4,3,6,Yes
+2132,52,Male,Human Resources,HR Executive,4720,10,No,2,4,9,No
+2133,43,Male,IT,Support Analyst,3790,11,No,3,3,13,No
+2134,39,Male,Research & Development,Research Director,9940,7,Yes,3,4,22,No
+2135,49,Female,Human Resources,HR Manager,10700,12,No,3,3,25,No
+2136,40,Female,Finance,Financial Analyst,5090,7,No,2,2,1,Yes
+2137,37,Male,Finance,Accountant,4980,4,No,4,2,8,No
+2138,35,Female,Sales,Sales Executive,2300,2,No,4,4,2,No
+2139,47,Male,IT,Support Analyst,2280,5,Yes,2,1,28,Yes
+2140,43,Female,IT,Support Analyst,4450,10,No,4,3,15,No
+2141,51,Female,Finance,Financial Analyst,4870,4,No,4,3,16,No
+2142,34,Female,Research & Development,Lab Technician,3200,2,Yes,3,4,8,No
+2143,34,Female,Sales,Sales Representative,5830,7,Yes,3,4,20,Yes
+2144,33,Male,Research & Development,Lab Technician,3480,5,No,4,2,11,No
+2145,40,Female,Research & Development,Research Scientist,4820,4,Yes,3,4,2,Yes
+2146,31,Male,Research & Development,Lab Technician,2960,4,Yes,4,3,19,No
+2147,45,Female,IT,IT Manager,8360,6,Yes,4,2,20,No
+2148,40,Male,Human Resources,HR Executive,2720,1,No,1,2,8,Yes
+2149,28,Male,Human Resources,HR Executive,3510,4,No,4,1,21,No
+2150,19,Male,Human Resources,HR Manager,7050,0,No,2,3,15,Yes
+2151,21,Male,Sales,Sales Executive,2810,1,No,1,4,9,Yes
+2152,50,Female,Sales,Sales Representative,5790,6,No,3,4,15,No
+2153,36,Male,Research & Development,Research Scientist,3000,5,Yes,1,3,8,Yes
+2154,38,Male,IT,IT Manager,6360,5,No,2,4,3,Yes
+2155,33,Female,Human Resources,HR Executive,4010,3,No,4,2,11,No
+2156,41,Female,IT,Software Engineer,8160,9,Yes,3,3,29,Yes
+2157,20,Female,Human Resources,HR Executive,4020,0,No,2,3,10,No
+2158,19,Male,IT,Support Analyst,1800,0,No,2,4,24,Yes
+2159,22,Male,Finance,Financial Analyst,3430,1,No,4,1,27,Yes
+2160,38,Male,IT,Support Analyst,6670,8,Yes,3,3,4,Yes
+2161,43,Female,IT,Support Analyst,4420,2,No,3,1,22,No
+2162,41,Male,Finance,Financial Analyst,5830,2,No,1,2,11,No
+2163,36,Female,IT,IT Manager,9670,3,No,1,1,9,Yes
+2164,25,Female,IT,IT Manager,4150,3,Yes,1,3,22,No
+2165,44,Female,Sales,Sales Executive,4900,5,No,4,2,12,No
+2166,34,Female,Sales,Sales Executive,3180,6,No,4,1,19,No
+2167,37,Male,Finance,Accountant,2940,6,Yes,4,3,22,No
+2168,36,Female,Sales,Sales Representative,1800,2,No,4,4,2,No
+2169,33,Male,Research & Development,Lab Technician,1800,3,No,4,3,2,No
+2170,30,Male,Sales,Sales Executive,2180,1,No,4,2,3,No
+2171,32,Male,Human Resources,HR Manager,10050,3,Yes,4,3,15,Yes
+2172,25,Female,Sales,Sales Representative,4160,0,No,4,1,16,Yes
+2173,39,Male,IT,IT Manager,10670,7,Yes,4,3,25,No
+2174,35,Female,Research & Development,Lab Technician,5590,4,No,4,3,1,Yes
+2175,46,Male,IT,Software Engineer,4380,8,Yes,3,3,14,No
+2176,21,Female,Finance,Accountant,1800,0,No,4,3,19,No
+2177,48,Female,Human Resources,HR Manager,12890,8,No,4,3,15,No
+2178,36,Female,Research & Development,Research Scientist,4410,4,Yes,3,4,24,Yes
+2179,35,Female,Human Resources,HR Executive,2530,2,No,4,3,3,No
+2180,30,Male,IT,Support Analyst,5170,5,Yes,4,4,26,No
+2181,30,Male,IT,IT Manager,7250,3,No,4,4,13,No
+2182,24,Male,Sales,Sales Representative,4830,0,Yes,2,2,23,No
+2183,45,Female,Sales,Sales Manager,7040,5,No,1,3,7,No
+2184,35,Male,IT,Software Engineer,3530,6,Yes,3,2,2,No
+2185,43,Male,Human Resources,HR Manager,9390,7,No,3,2,27,No
+2186,44,Male,Sales,Sales Representative,4050,6,Yes,3,3,7,No
+2187,32,Female,Research & Development,Lab Technician,1800,4,No,3,4,27,No
+2188,35,Male,Research & Development,Research Director,10660,6,No,3,4,12,No
+2189,34,Male,Research & Development,Research Director,10620,7,No,3,2,3,No
+2190,46,Female,Finance,Accountant,3160,2,No,3,3,28,Yes
+2191,38,Male,Sales,Sales Executive,6200,9,Yes,4,3,22,No
+2192,38,Male,Sales,Sales Executive,3010,4,No,1,3,23,Yes
+2193,43,Female,Research & Development,Research Director,11150,7,No,1,3,22,No
+2194,36,Female,Research & Development,Research Scientist,2850,4,No,2,4,15,No
+2195,55,Male,Finance,Accountant,3370,8,Yes,2,2,2,Yes
+2196,29,Male,Human Resources,HR Manager,7810,2,No,1,4,6,Yes
+2197,48,Female,Sales,Sales Representative,5660,11,No,2,4,15,No
+2198,50,Female,Research & Development,Lab Technician,5540,8,Yes,2,3,17,Yes
+2199,27,Female,Sales,Sales Representative,4440,3,Yes,3,1,1,Yes
+2200,45,Female,IT,Software Engineer,5350,1,No,3,3,10,Yes
+2201,40,Female,IT,IT Manager,5420,0,No,3,1,19,No
+2202,45,Female,Sales,Sales Executive,1800,3,Yes,2,3,11,No
+2203,26,Male,Research & Development,Research Scientist,3210,1,Yes,2,4,28,No
+2204,39,Male,Sales,Sales Manager,10410,3,No,1,3,28,Yes
+2205,28,Male,Research & Development,Research Scientist,4670,2,No,2,4,15,No
+2206,34,Male,IT,IT Manager,8910,5,No,4,2,10,No
+2207,50,Male,Finance,Financial Analyst,6590,14,No,2,3,29,No
+2208,36,Female,Sales,Sales Manager,9600,8,No,4,3,14,No
+2209,19,Female,Research & Development,Research Director,10180,0,No,3,2,24,No
+2210,24,Female,Research & Development,Research Scientist,2810,2,No,4,2,11,No
+2211,27,Female,Sales,Sales Executive,3620,2,No,2,3,27,No
+2212,46,Male,Research & Development,Research Director,8830,10,Yes,3,3,6,No
+2213,31,Male,Sales,Sales Executive,5500,5,No,1,2,2,No
+2214,23,Female,Human Resources,HR Executive,2620,1,No,3,3,1,No
+2215,47,Female,IT,Software Engineer,4020,6,Yes,1,1,14,No
+2216,39,Male,Sales,Sales Representative,4610,8,No,3,2,8,No
+2217,40,Male,Research & Development,Research Director,9870,8,No,1,1,21,No
+2218,30,Male,Sales,Sales Executive,8220,5,Yes,4,4,7,No
+2219,50,Male,IT,IT Manager,12600,13,No,4,2,13,No
+2220,36,Male,Research & Development,Research Director,10120,5,No,4,2,7,No
+2221,19,Male,Human Resources,HR Executive,1800,0,No,4,3,1,No
+2222,27,Female,Human Resources,HR Manager,5380,0,No,1,3,6,No
+2223,29,Male,Research & Development,Lab Technician,1800,1,No,4,1,5,Yes
+2224,36,Male,Sales,Sales Representative,3550,6,No,2,1,20,Yes
+2225,44,Male,IT,Support Analyst,3420,2,No,2,4,9,No
+2226,30,Male,Research & Development,Lab Technician,4150,4,No,1,1,12,No
+2227,32,Female,IT,Software Engineer,1800,2,No,2,4,1,No
+2228,57,Male,Research & Development,Research Director,9470,3,Yes,2,4,11,No
+2229,38,Female,Research & Development,Research Scientist,4230,8,Yes,1,3,22,No
+2230,32,Female,IT,Support Analyst,4560,1,No,3,2,1,No
+2231,37,Female,Research & Development,Lab Technician,4700,8,No,3,3,2,No
+2232,26,Male,IT,Support Analyst,3240,2,No,4,3,1,Yes
+2233,42,Female,Research & Development,Research Director,7380,3,No,2,3,22,No
+2234,46,Male,IT,Software Engineer,2450,3,Yes,2,2,29,No
+2235,32,Male,Human Resources,HR Executive,3870,4,Yes,4,4,5,No
+2236,46,Female,Finance,Finance Manager,9680,4,No,4,4,26,No
+2237,34,Male,Research & Development,Research Director,10220,5,No,1,3,10,No
+2238,40,Female,Research & Development,Research Scientist,3380,6,Yes,4,3,26,No
+2239,30,Female,Finance,Finance Manager,5660,0,No,4,3,27,Yes
+2240,30,Female,Research & Development,Research Director,8500,1,No,3,4,14,No
+2241,24,Male,Research & Development,Lab Technician,5120,2,No,4,4,18,No
+2242,39,Male,IT,IT Manager,7110,1,No,4,2,25,No
+2243,34,Male,Sales,Sales Manager,8810,6,No,4,2,3,No
+2244,35,Female,Finance,Financial Analyst,3790,6,No,4,1,19,No
+2245,27,Female,IT,IT Manager,9010,3,No,4,3,15,No
+2246,26,Male,Human Resources,HR Executive,4940,3,No,4,3,5,No
+2247,31,Male,Research & Development,Research Scientist,1800,2,No,2,3,16,Yes
+2248,41,Male,IT,Software Engineer,6400,10,Yes,1,3,17,No
+2249,40,Female,Finance,Finance Manager,9710,0,No,3,3,6,No
+2250,31,Male,IT,Software Engineer,3440,0,No,2,2,17,Yes
+2251,40,Male,Finance,Financial Analyst,3310,6,Yes,2,4,13,No
+2252,53,Male,Sales,Sales Manager,5680,1,No,2,3,8,No
+2253,38,Female,IT,Support Analyst,4210,5,Yes,1,3,12,No
+2254,55,Male,IT,Support Analyst,6510,6,No,2,4,18,No
+2255,41,Female,Research & Development,Research Scientist,6320,8,No,4,3,5,No
+2256,49,Female,Sales,Sales Manager,11650,6,No,3,3,18,No
+2257,32,Female,Research & Development,Research Scientist,2650,2,No,4,2,8,No
+2258,48,Female,Sales,Sales Representative,5860,10,Yes,4,1,5,No
+2259,26,Male,Sales,Sales Manager,7310,3,No,4,3,16,No
+2260,39,Male,Finance,Accountant,4040,2,No,1,1,4,No
+2261,34,Male,IT,IT Manager,7600,1,No,3,3,11,No
+2262,19,Male,Human Resources,HR Manager,6390,0,No,4,2,19,No
+2263,25,Male,IT,IT Manager,7950,3,No,3,4,7,No
+2264,47,Male,Human Resources,HR Manager,11630,10,No,4,1,23,No
+2265,41,Male,Research & Development,Research Director,8900,0,No,4,4,25,No
+2266,49,Male,Sales,Sales Representative,4720,3,Yes,1,2,20,Yes
+2267,39,Male,Research & Development,Lab Technician,8650,8,No,3,3,29,No
+2268,19,Male,Research & Development,Research Scientist,3720,0,Yes,3,3,17,No
+2269,39,Female,Research & Development,Lab Technician,2810,5,Yes,1,3,18,Yes
+2270,32,Male,Research & Development,Research Scientist,4540,1,Yes,2,3,19,No
+2271,32,Male,Sales,Sales Representative,1960,2,Yes,1,1,12,No
+2272,33,Male,Research & Development,Research Director,6910,3,No,2,3,16,No
+2273,30,Male,Sales,Sales Representative,4650,3,No,1,3,24,No
+2274,28,Female,Finance,Finance Manager,8010,4,No,4,3,12,No
+2275,48,Male,Sales,Sales Executive,4860,7,No,4,3,16,No
+2276,41,Female,Research & Development,Research Director,10050,10,Yes,3,3,4,No
+2277,31,Female,Research & Development,Research Scientist,3290,3,No,2,4,5,No
+2278,33,Female,Sales,Sales Representative,1800,3,Yes,2,3,16,No
+2279,46,Female,Research & Development,Research Director,10240,4,Yes,2,2,22,No
+2280,40,Female,Research & Development,Research Director,10730,4,No,2,3,29,No
+2281,39,Male,Sales,Sales Executive,5460,10,No,4,3,11,No
+2282,26,Female,Finance,Finance Manager,10130,2,No,4,1,21,No
+2283,33,Male,Research & Development,Research Director,9240,1,No,4,2,9,No
+2284,27,Male,Sales,Sales Representative,4750,1,Yes,2,1,4,Yes
+2285,20,Male,Finance,Accountant,4850,0,No,4,3,25,No
+2286,45,Male,Sales,Sales Manager,8030,7,No,3,2,19,No
+2287,34,Male,IT,Support Analyst,5140,4,No,4,3,13,No
+2288,33,Male,Research & Development,Research Scientist,3700,4,No,2,2,6,No
+2289,28,Male,Sales,Sales Representative,3780,0,No,2,3,29,No
+2290,44,Male,Research & Development,Research Scientist,2560,1,No,2,4,18,Yes
+2291,56,Male,Research & Development,Lab Technician,7340,5,No,1,4,20,No
+2292,42,Female,Research & Development,Research Scientist,6100,3,Yes,4,3,28,No
+2293,45,Female,Sales,Sales Manager,10510,9,No,3,4,22,No
+2294,26,Female,Research & Development,Lab Technician,4280,3,No,2,3,28,No
+2295,39,Female,Research & Development,Lab Technician,4920,6,Yes,3,3,13,No
+2296,39,Male,Human Resources,HR Manager,10600,8,No,2,4,14,No
+2297,50,Female,Sales,Sales Representative,7890,12,No,3,3,19,Yes
+2298,37,Female,Sales,Sales Manager,7480,4,No,3,3,2,No
+2299,28,Female,IT,Support Analyst,1800,3,No,2,3,9,No
+2300,36,Male,Sales,Sales Manager,11580,7,No,3,3,10,No
+2301,33,Female,Human Resources,HR Executive,5410,7,No,3,4,1,No
+2302,50,Male,Research & Development,Research Director,11140,13,No,3,3,11,No
+2303,43,Female,Finance,Financial Analyst,3240,5,No,2,2,10,Yes
+2304,40,Female,Sales,Sales Representative,1800,1,Yes,2,2,14,Yes
+2305,39,Female,Finance,Finance Manager,7870,2,Yes,4,1,10,No
+2306,45,Male,Sales,Sales Manager,7300,7,Yes,4,4,10,No
+2307,32,Female,Sales,Sales Representative,3180,1,No,2,4,25,No
+2308,29,Male,Human Resources,HR Manager,9350,4,Yes,2,3,26,No
+2309,20,Male,Sales,Sales Representative,1800,0,No,1,2,17,No
+2310,48,Female,Research & Development,Research Scientist,6080,6,Yes,4,2,19,Yes
+2311,41,Female,Human Resources,HR Manager,10050,4,No,4,3,6,No
+2312,43,Male,Sales,Sales Representative,6760,12,Yes,3,1,29,No
+2313,37,Female,IT,IT Manager,7780,4,Yes,2,3,19,No
+2314,52,Male,Research & Development,Research Scientist,5150,11,No,1,4,14,No
+2315,28,Male,Finance,Finance Manager,7470,4,No,2,2,28,No
+2316,48,Male,Sales,Sales Executive,3180,11,No,3,2,8,No
+2317,29,Female,Sales,Sales Representative,3890,4,No,4,2,6,No
+2318,33,Male,Human Resources,HR Manager,10600,6,No,4,1,21,No
+2319,26,Female,Sales,Sales Representative,1800,1,Yes,3,2,11,No
+2320,38,Male,Research & Development,Lab Technician,3750,2,No,3,3,16,No
+2321,34,Female,Finance,Accountant,2840,2,No,3,3,5,No
+2322,41,Male,Research & Development,Research Director,8060,1,Yes,1,3,24,Yes
+2323,32,Male,Sales,Sales Representative,3640,0,Yes,2,1,8,No
+2324,24,Female,Sales,Sales Representative,4580,2,Yes,3,4,5,No
+2325,42,Male,Research & Development,Research Scientist,5050,11,No,1,4,5,No
+2326,48,Female,IT,Software Engineer,7510,12,Yes,2,3,15,Yes
+2327,43,Male,IT,IT Manager,7880,3,Yes,2,3,16,Yes
+2328,36,Male,Research & Development,Lab Technician,1800,0,Yes,1,3,29,Yes
+2329,40,Female,Sales,Sales Manager,13160,8,No,4,4,10,No
+2330,22,Male,Sales,Sales Manager,7910,1,Yes,3,3,4,No
+2331,34,Female,Sales,Sales Executive,3330,4,No,3,3,5,No
+2332,47,Female,Sales,Sales Executive,6470,6,No,3,2,6,No
+2333,41,Female,Finance,Finance Manager,10460,7,No,4,2,20,No
+2334,29,Female,Research & Development,Research Scientist,2960,4,No,3,1,8,No
+2335,45,Female,Sales,Sales Manager,9770,6,No,2,3,13,No
+2336,36,Female,Human Resources,HR Executive,4300,4,No,2,3,18,No
+2337,43,Male,Research & Development,Research Scientist,3820,5,No,2,3,20,No
+2338,24,Female,Sales,Sales Representative,1800,0,No,3,1,22,No
+2339,32,Male,Finance,Finance Manager,8390,2,Yes,4,2,28,No
+2340,40,Female,Finance,Finance Manager,7380,4,No,4,4,16,Yes
+2341,40,Female,Sales,Sales Executive,1900,3,No,1,4,27,Yes
+2342,42,Female,IT,Software Engineer,5150,8,No,4,4,10,No
+2343,37,Male,Research & Development,Research Scientist,8000,7,No,3,3,9,No
+2344,35,Female,Human Resources,HR Manager,6670,3,No,2,3,28,No
+2345,41,Male,Human Resources,HR Manager,10540,8,No,2,3,27,No
+2346,45,Male,IT,Support Analyst,2520,7,No,3,3,3,No
+2347,23,Female,Research & Development,Lab Technician,1800,1,No,4,3,6,No
+2348,34,Female,Sales,Sales Executive,1960,0,No,1,1,9,Yes
+2349,35,Male,IT,Software Engineer,4540,2,No,2,3,5,No
+2350,38,Male,Research & Development,Research Director,10490,8,No,3,3,9,No
+2351,46,Male,Research & Development,Research Scientist,6460,11,No,2,4,2,No
+2352,25,Male,IT,IT Manager,10310,3,No,2,3,8,Yes
+2353,42,Male,Human Resources,HR Manager,11130,9,Yes,2,3,1,No
+2354,21,Female,Finance,Finance Manager,6940,1,No,4,3,5,No
+2355,30,Female,Research & Development,Research Director,6070,0,No,3,3,9,No
+2356,32,Female,Human Resources,HR Executive,2050,0,No,3,4,28,No
+2357,34,Male,Sales,Sales Representative,4960,6,Yes,2,3,9,No
+2358,31,Female,Sales,Sales Representative,2330,1,No,3,3,28,No
+2359,32,Male,Sales,Sales Executive,2470,1,Yes,3,3,28,Yes
+2360,34,Male,Sales,Sales Representative,3900,7,No,3,3,18,No
+2361,34,Female,Research & Development,Research Scientist,2250,3,No,3,2,17,No
+2362,20,Female,Sales,Sales Manager,5700,0,No,3,3,26,No
+2363,24,Female,Finance,Finance Manager,6630,1,Yes,2,3,3,Yes
+2364,33,Male,Research & Development,Lab Technician,5830,2,No,4,3,9,No
+2365,42,Male,Research & Development,Lab Technician,6050,6,No,4,2,18,No
+2366,46,Male,Finance,Accountant,4920,1,No,4,4,26,No
+2367,60,Female,IT,IT Manager,11210,11,No,3,3,19,No
+2368,38,Male,IT,Support Analyst,3280,3,No,2,2,22,Yes
+2369,30,Female,Finance,Accountant,3740,0,Yes,1,3,10,Yes
+2370,38,Female,IT,Software Engineer,3220,4,No,4,3,24,No
+2371,43,Female,Research & Development,Lab Technician,6470,7,No,4,4,5,Yes
+2372,38,Male,Finance,Finance Manager,8670,3,Yes,2,2,21,Yes
+2373,27,Female,Sales,Sales Manager,9030,1,Yes,3,3,26,No
+2374,36,Male,Finance,Financial Analyst,2300,3,No,1,3,1,No
+2375,36,Male,Research & Development,Lab Technician,7820,8,Yes,3,4,2,No
+2376,24,Male,Research & Development,Lab Technician,3470,2,No,3,3,22,No
+2377,26,Female,Research & Development,Lab Technician,3840,1,Yes,3,3,5,No
+2378,48,Male,Research & Development,Lab Technician,4910,11,Yes,2,3,12,No
+2379,19,Male,IT,IT Manager,6470,0,No,1,1,28,No
+2380,38,Female,IT,IT Manager,10490,6,No,4,1,18,No
+2381,34,Male,IT,Software Engineer,1800,5,No,4,3,23,No
+2382,49,Male,Sales,Sales Manager,9710,1,No,3,3,7,No
+2383,42,Male,Research & Development,Research Scientist,4500,9,Yes,3,2,27,Yes
+2384,29,Male,Sales,Sales Representative,3970,0,No,2,4,26,No
+2385,48,Male,IT,Software Engineer,6010,14,Yes,4,4,24,No
+2386,32,Female,Sales,Sales Executive,2760,1,Yes,3,3,28,Yes
+2387,55,Male,Research & Development,Lab Technician,3920,4,No,3,3,4,Yes
+2388,52,Female,Sales,Sales Executive,6460,8,Yes,1,3,22,Yes
+2389,36,Female,IT,Software Engineer,2180,3,No,3,4,18,No
+2390,44,Male,Finance,Financial Analyst,3990,2,No,4,3,27,No
+2391,38,Female,Research & Development,Research Scientist,3600,2,No,4,3,11,No
+2392,29,Male,IT,IT Manager,10280,5,Yes,1,3,19,No
+2393,46,Male,Sales,Sales Representative,2210,3,No,2,3,7,No
+2394,41,Female,IT,Software Engineer,2520,0,No,3,1,12,No
+2395,44,Female,Sales,Sales Representative,2680,4,Yes,4,3,29,No
+2396,46,Male,Research & Development,Lab Technician,3860,6,Yes,3,4,27,Yes
+2397,50,Female,Research & Development,Research Scientist,4450,1,No,4,4,27,No
+2398,46,Male,Research & Development,Research Director,12180,9,Yes,3,1,26,No
+2399,36,Male,Sales,Sales Manager,7390,4,Yes,4,3,1,No
+2400,38,Male,Research & Development,Lab Technician,4830,8,No,2,4,6,No
+2401,41,Female,IT,Software Engineer,3360,3,No,3,3,19,No
+2402,36,Female,Finance,Financial Analyst,1800,0,No,1,3,17,No
+2403,35,Male,Research & Development,Research Scientist,3200,4,No,2,3,10,Yes
+2404,54,Female,Sales,Sales Representative,6340,17,No,4,1,2,No
+2405,41,Female,Sales,Sales Executive,3350,0,No,4,3,26,No
+2406,54,Male,Sales,Sales Representative,5240,13,No,1,3,1,No
+2407,30,Female,Sales,Sales Manager,10280,2,No,2,3,16,No
+2408,37,Male,Sales,Sales Representative,1800,6,Yes,1,2,4,No
+2409,33,Male,IT,Support Analyst,4010,2,Yes,1,3,5,No
+2410,33,Male,Sales,Sales Executive,5340,6,Yes,4,4,25,Yes
+2411,34,Female,Human Resources,HR Manager,7800,4,No,3,1,4,No
+2412,36,Male,Research & Development,Research Director,5900,3,Yes,2,3,6,Yes
+2413,33,Male,Sales,Sales Representative,3410,2,No,3,3,5,No
+2414,53,Female,Research & Development,Lab Technician,4170,11,Yes,4,2,2,No
+2415,43,Male,Research & Development,Research Scientist,5100,3,Yes,4,2,9,No
+2416,30,Female,Research & Development,Research Scientist,3300,2,No,4,1,27,Yes
+2417,32,Female,Sales,Sales Representative,4390,6,Yes,1,3,18,No
+2418,44,Male,Research & Development,Research Director,8620,3,No,3,3,3,No
+2419,42,Male,Finance,Financial Analyst,6180,8,No,2,4,10,Yes
+2420,32,Female,Sales,Sales Representative,2780,1,No,1,3,15,Yes
+2421,45,Male,Sales,Sales Manager,9270,3,No,4,3,11,No
+2422,24,Female,Research & Development,Research Director,8680,2,Yes,2,3,13,Yes
+2423,33,Female,Research & Development,Research Scientist,2670,3,No,2,2,8,Yes
+2424,52,Female,Sales,Sales Executive,6390,7,No,2,3,16,No
+2425,19,Male,Finance,Accountant,4890,0,Yes,1,3,20,Yes
+2426,35,Female,Research & Development,Lab Technician,6390,7,Yes,4,4,4,Yes
+2427,46,Male,Finance,Finance Manager,10870,10,Yes,1,4,5,No
+2428,36,Male,Research & Development,Research Scientist,4150,2,Yes,3,1,14,Yes
+2429,30,Male,Sales,Sales Executive,1800,2,No,4,3,3,No
+2430,29,Male,Sales,Sales Executive,1800,1,No,3,4,4,Yes
+2431,19,Female,Sales,Sales Executive,1800,0,No,3,1,12,No
+2432,25,Male,Research & Development,Research Scientist,2250,2,Yes,3,2,11,Yes
+2433,38,Female,Finance,Finance Manager,9690,3,No,2,1,20,No
+2434,32,Male,Sales,Sales Executive,2200,3,No,4,3,21,No
+2435,37,Male,Sales,Sales Manager,8760,7,No,3,1,2,No
+2436,36,Male,Sales,Sales Manager,5850,2,Yes,2,3,5,No
+2437,40,Male,Sales,Sales Manager,7720,4,No,3,1,22,No
+2438,22,Female,Sales,Sales Representative,1800,1,No,3,2,1,No
+2439,34,Female,Finance,Accountant,5080,4,No,1,3,13,No
+2440,34,Female,IT,Support Analyst,2230,0,Yes,3,3,19,No
+2441,34,Male,Finance,Accountant,4500,2,No,4,3,18,No
+2442,29,Female,Research & Development,Lab Technician,4830,1,No,4,3,25,No
+2443,19,Male,IT,Support Analyst,3170,0,Yes,3,2,15,No
+2444,43,Female,IT,Software Engineer,4250,4,No,1,4,5,Yes
+2445,44,Female,Research & Development,Research Scientist,3630,3,No,4,3,17,No
+2446,58,Female,Human Resources,HR Executive,5990,13,No,4,3,3,No
+2447,43,Male,Research & Development,Lab Technician,1800,1,No,3,3,9,Yes
+2448,52,Female,Research & Development,Lab Technician,7220,14,No,3,4,6,No
+2449,42,Male,IT,IT Manager,9620,10,No,3,3,2,No
+2450,34,Female,Sales,Sales Representative,3220,7,No,2,4,4,Yes
+2451,41,Female,Sales,Sales Representative,1920,1,No,1,4,6,No
+2452,27,Male,IT,Support Analyst,2430,0,No,1,1,16,No
+2453,39,Female,Research & Development,Research Scientist,6700,10,No,1,2,4,No
+2454,36,Female,Sales,Sales Manager,6300,1,No,4,3,29,No
+2455,28,Male,Research & Development,Lab Technician,1800,1,No,4,1,27,No
+2456,48,Male,Research & Development,Research Director,10030,3,No,3,2,17,No
+2457,47,Male,Finance,Finance Manager,11170,9,Yes,2,2,9,No
+2458,41,Male,Research & Development,Research Director,11540,9,No,2,3,4,No
+2459,44,Female,Finance,Financial Analyst,2380,1,Yes,1,2,19,Yes
+2460,52,Male,Research & Development,Lab Technician,2310,6,Yes,3,1,7,Yes
+2461,36,Male,Finance,Accountant,5400,3,No,2,3,18,No
+2462,25,Female,Finance,Finance Manager,10280,3,No,1,3,23,No
+2463,29,Female,Research & Development,Research Director,7530,3,No,2,3,25,No
+2464,43,Female,IT,IT Manager,10010,6,No,4,2,16,No
+2465,39,Female,Research & Development,Lab Technician,5380,4,No,2,3,22,No
+2466,24,Male,Sales,Sales Representative,6500,1,No,4,3,15,Yes
+2467,49,Male,Research & Development,Research Director,10550,4,Yes,2,2,6,No
+2468,39,Male,Sales,Sales Executive,5550,7,No,3,2,23,No
+2469,51,Female,Research & Development,Lab Technician,3120,3,No,3,1,17,No
+2470,47,Male,Human Resources,HR Manager,9370,8,No,2,3,12,No
+2471,33,Female,IT,Software Engineer,4000,5,No,4,3,6,No
+2472,38,Male,Finance,Financial Analyst,3100,5,Yes,4,3,5,No
+2473,31,Female,Sales,Sales Manager,9400,3,No,3,4,12,No
+2474,30,Male,IT,IT Manager,8670,3,No,1,2,4,Yes
+2475,34,Female,Research & Development,Lab Technician,2150,0,Yes,3,3,1,No
+2476,42,Male,Human Resources,HR Executive,1800,1,No,1,3,15,No
+2477,49,Male,Research & Development,Lab Technician,2990,1,Yes,3,3,27,Yes
+2478,29,Female,IT,IT Manager,7330,1,Yes,2,2,29,No
+2479,43,Female,Research & Development,Research Director,9690,5,No,4,3,8,No
+2480,37,Male,Sales,Sales Representative,2060,3,No,2,4,19,Yes
+2481,35,Female,IT,Support Analyst,4480,3,No,1,3,13,Yes
+2482,47,Female,Human Resources,HR Manager,10540,10,No,4,3,23,No
+2483,34,Female,IT,Software Engineer,7300,6,Yes,4,4,7,No
+2484,49,Male,Sales,Sales Executive,4900,11,Yes,3,3,21,Yes
+2485,34,Male,Sales,Sales Representative,7060,5,No,3,4,6,No
+2486,29,Female,Human Resources,HR Executive,6860,0,No,4,3,21,Yes
+2487,44,Male,IT,IT Manager,8780,4,No,3,3,28,No
+2488,24,Female,Human Resources,HR Manager,10920,1,No,2,2,2,No
+2489,27,Male,Research & Development,Lab Technician,4900,2,No,3,3,9,No
+2490,36,Female,Human Resources,HR Executive,2040,4,No,4,3,13,Yes
+2491,37,Male,Sales,Sales Manager,8340,5,No,1,1,25,No
+2492,35,Male,Research & Development,Lab Technician,6020,6,No,3,2,21,No
+2493,20,Female,Research & Development,Research Scientist,3060,0,Yes,3,3,18,Yes
+2494,25,Female,IT,Support Analyst,4230,1,Yes,1,3,1,Yes
+2495,42,Male,Research & Development,Research Director,11450,10,No,3,3,13,No
+2496,42,Female,IT,IT Manager,12990,10,No,1,2,1,No
+2497,28,Female,Human Resources,HR Executive,2900,2,No,1,3,12,No
+2498,40,Female,Finance,Finance Manager,8600,8,No,4,2,18,No
+2499,39,Male,IT,IT Manager,6940,1,No,4,4,24,No
+2500,46,Female,Sales,Sales Representative,5140,8,Yes,1,3,6,No
