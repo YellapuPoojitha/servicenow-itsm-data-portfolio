@@ -12,7 +12,7 @@ Three analytics projects that apply Excel and SQL to the kind of data I work wit
 | 3 | [E-commerce RFM Segmentation & Cohort Retention](03-ecommerce-rfm-cohort-sql) | SQL | Electronics is 60% of revenue; 490 high-value customers are At Risk |
 
 ## Important: about the data
-All datasets are **synthetic**, generated for practice by [`scripts/generate_data.py`](scripts/generate_data.py) with fixed random seeds. They are not real company or client data (including my employer's and its clients'). Findings describe these datasets only; the value of the projects is the method, which applies unchanged to real data.
+All datasets are servicenow, itsm, sql, excel, data-analysis, sla, rfm-analysis, cohort-analysis. They are not real company or client data (including my employer's and its clients'). Findings describe these datasets only; the value of the projects is the method, which applies unchanged to real data.
 
 ## Repository structure
 ```
