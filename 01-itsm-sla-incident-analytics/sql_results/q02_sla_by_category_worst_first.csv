@@ -1,0 +1,8 @@
+category,incidents,sla_met_pct,avg_hrs
+Database,560,63.4,33.3
+Access Request,2772,65.0,34.8
+Email,991,65.3,32.7
+Hardware,1191,65.5,32.7
+Software,1619,65.5,33.3
+Network,1040,66.5,33.7
+Password Reset,1827,99.5,6.8
