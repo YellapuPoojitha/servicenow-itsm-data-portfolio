@@ -1,6 +1,0 @@
-segment,customers,avg_spend,avg_orders,avg_recency_days
-Champions,365,62693.0,3.8,126.0
-At Risk,490,51532.0,3.5,435.0
-Loyal,370,21570.0,2.4,117.0
-Lost,278,17578.0,1.6,570.0
-Potential,447,14104.0,1.4,228.0
